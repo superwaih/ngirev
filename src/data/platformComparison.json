@@ -1,0 +1,123 @@
+{
+  "eyebrow": "Evidence desk / platform comparison",
+  "title": "Three ways election information moves",
+  "intro": "A plain-language comparison of NGelectionpolls, N-Alert (NISPSAS), and Yiaga Africa Watching The Vote. These platforms sit in the same civic information landscape, but they are built for different jobs.",
+  "reviewedOn": "22 August 2026",
+  "reviewNote": "Reviewed against the public pages and methodology documents linked below. A blank or unverified detail is described as “not identified in the reviewed public sources”; it should not be read as proof that a capability does not exist.",
+  "disclaimer": "This is not a ranking, scorecard, endorsement, or substitute for each organisation’s own documentation. It is a snapshot of publicly stated purpose, operating model, and access points.",
+  "platforms": [
+    {
+      "id": "ngelectionpolls",
+      "name": "NGelectionpolls",
+      "tagline": "Public election visibility",
+      "description": "Self-described as independent, non-partisan, and citizen-powered. Its public-facing work is organised around election results, transparency, and coverage pages.",
+      "accent": "accent",
+      "sources": [
+        { "label": "Home", "href": "/" },
+        { "label": "Results", "href": "/results" },
+        { "label": "Transparency", "href": "/transparency" }
+      ]
+    },
+    {
+      "id": "n-alert",
+      "name": "N-Alert (NISPSAS)",
+      "tagline": "Early warning and public safety",
+      "description": "The official site describes a citizen-powered early-warning and public-safety infrastructure designed for state adoption and ownership. It classifies and routes alerts to responders, including election-security risks.",
+      "accent": "ochre",
+      "sources": [
+        { "label": "Official site", "href": "https://www.nalerts.com.ng/" }
+      ]
+    },
+    {
+      "id": "yiaga",
+      "name": "Yiaga Africa Watching The Vote",
+      "tagline": "Citizen-led election observation",
+      "description": "A citizen-led election-observation initiative. Its methodology uses trained observers at randomly sampled polling units and a parallel vote tabulation model to analyse and share findings in near real time.",
+      "accent": "plum",
+      "sources": [
+        { "label": "About Watching The Vote", "href": "https://watchingthevote.org/about/" },
+        { "label": "Methodology", "href": "https://watchingthevote.org/methodology/" },
+        { "label": "Yiaga Africa", "href": "https://yiaga.org/about/" }
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "purpose",
+      "label": "Primary purpose",
+      "question": "What is the platform principally for?",
+      "values": {
+        "ngelectionpolls": "Public visibility into election results, coverage, and transparency through a citizen-powered monitoring platform.",
+        "n-alert": "Early warning and public safety infrastructure: citizen alerts are classified and routed to responders, with election-security risks included in scope.",
+        "yiaga": "Independent citizen-led observation of elections, including a statistically grounded Parallel Vote Tabulation (PVT) process."
+      }
+    },
+    {
+      "id": "governance",
+      "label": "Governance / independence",
+      "question": "How does the public description frame stewardship?",
+      "values": {
+        "ngelectionpolls": "Self-described as independent, non-partisan, and citizen-powered.",
+        "n-alert": "Designed for state adoption and ownership. The reviewed public source does not identify a comparable non-partisanship or independence statement.",
+        "yiaga": "Presented as a Yiaga Africa citizen-led election-observation initiative. The reviewed methodology describes the observation design; it does not set out a comparable platform-governance statement."
+      }
+    },
+    {
+      "id": "collection",
+      "label": "Data collection",
+      "question": "How is information gathered or produced?",
+      "values": {
+        "ngelectionpolls": "Citizen-powered reporting and election monitoring are described through its public coverage and results work. The reviewed internal pages do not publish a single comparable sampling or observer methodology.",
+        "n-alert": "Citizens submit alerts; the system classifies and routes them to responders. The reviewed source does not identify an election-results collection methodology.",
+        "yiaga": "Trained observers report from randomly sampled polling units by SMS to a central database; findings are analysed through PVT."
+      }
+    },
+    {
+      "id": "coverage",
+      "label": "Coverage model",
+      "question": "What kind of geographic or operational reach is described?",
+      "values": {
+        "ngelectionpolls": "Public coverage pages show where the platform is monitoring and publishing election information.",
+        "n-alert": "A public-safety infrastructure intended for state adoption and ownership, with alerts routed to relevant responders.",
+        "yiaga": "A statistically designed sample of polling units, rather than an emergency-response footprint; the sample supports national-level election estimates."
+      }
+    },
+    {
+      "id": "access",
+      "label": "Public access / data",
+      "question": "What can people access, and what is not identified?",
+      "values": {
+        "ngelectionpolls": "Public results, transparency, and coverage pages are available. A formal open-data licence and self-service public API are not yet published in the reviewed internal sources.",
+        "n-alert": "The reviewed source describes the service and alert-routing model. It does not publish a comparable public raw election-results API.",
+        "yiaga": "Findings are shared publicly as part of the observation and PVT work. The methodology page does not describe a public raw-data API."
+      }
+    },
+    {
+      "id": "response",
+      "label": "Response / timing",
+      "question": "How does the platform relate to time and response?",
+      "values": {
+        "ngelectionpolls": "Built for public election visibility and timely reporting. A formal response-time SLA is not identified in the reviewed internal sources.",
+        "n-alert": "Designed to classify and route alerts to responders. A comparable response-time SLA is not identified in the reviewed public source.",
+        "yiaga": "Reports are sent to a central database and findings are analysed and shared in near real time using PVT. This is not an emergency dispatch service."
+      }
+    }
+  ],
+  "caveatsTitle": "Read the edges, not just the centre",
+  "caveats": [
+    "The platforms are not interchangeable: public election visibility, emergency-oriented alert routing, and statistically designed election observation answer different questions.",
+    "Descriptions reflect what the linked public sources say at review time. “Not identified in the reviewed public sources” means the detail was not found there; it does not establish that the capability is absent.",
+    "Public access to a result or finding does not automatically mean the underlying raw dataset, licence, sampling frame, or response log is available for reuse."
+  ],
+  "sourcesTitle": "Sources and review trail",
+  "sourcesIntro": "Follow the original pages for context, current methodology, and each organisation’s own wording. Internal NGelectionpolls links stay on this site; external sources open in a new tab.",
+  "sources": [
+    { "label": "NGelectionpolls — Home", "detail": "Platform self-description and public access point.", "href": "/" },
+    { "label": "NGelectionpolls — Results", "detail": "Public election results and coverage surface.", "href": "/results" },
+    { "label": "NGelectionpolls — Transparency", "detail": "Public transparency information.", "href": "/transparency" },
+    { "label": "N-Alert (NISPSAS) — Official site", "detail": "Citizen-powered early warning, public safety, adoption, and alert-routing description.", "href": "https://www.nalerts.com.ng/" },
+    { "label": "Yiaga Africa Watching The Vote — About", "detail": "Initiative overview and citizen-led election-observation framing.", "href": "https://watchingthevote.org/about/" },
+    { "label": "Yiaga Africa Watching The Vote — Methodology", "detail": "Observer sampling, SMS reporting, central database, and PVT methodology.", "href": "https://watchingthevote.org/methodology/" },
+    { "label": "Yiaga Africa — About", "detail": "Organisation-level context.", "href": "https://yiaga.org/about/" }
+  ]
+}

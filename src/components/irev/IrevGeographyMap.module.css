@@ -1,0 +1,46 @@
+.panel { grid-column: 1 / -1; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); padding: 22px; min-width: 0; }
+.header, .tools, .crumbs, .pagination, .legend { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.header { justify-content: space-between; margin-bottom: 12px; }
+.header h3 { font-size: 16px; font-weight: 650; }
+.eyebrow { color: var(--accent); text-transform: uppercase; font-size: 9px; letter-spacing: .09em; margin-bottom: 5px; }
+.note, .licenses { color: var(--quiet); font-size: 11px; line-height: 1.65; }
+.crumbs { gap: 8px; margin: 14px 0; font-size: 12px; }
+.crumbs button { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.panel button { cursor: pointer; }
+.panel button:disabled { cursor: default; opacity: .5; }
+.button, .pagination button { border: 1px solid var(--line); border-radius: 6px; padding: 7px 11px; font-size: 11px; background: var(--bg); }
+.tools { padding: 12px 0; border-top: 1px solid var(--line); }
+.tools label { color: var(--quiet); font-size: 11px; display: flex; align-items: center; gap: 7px; }
+.tools select, .search input { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px; max-width: 100%; }
+.tools select { max-width: 270px; font-size: 11px; }
+.workspace { display: grid; grid-template-columns: minmax(0, 1fr) 310px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.canvas { height: 490px; width: 100%; background: var(--bg); }
+.areaLabel { pointer-events: none; max-width: 85px; text-align: center; color: #132a22; font: 650 11px/1.15 system-ui, sans-serif; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff, 0 0 4px #fff; }
+.mapWrap { position: relative; min-width: 0; --border: var(--line); --border-dim: var(--line); --bg-card: var(--paper); --text: var(--ink); --text-2: var(--quiet); --text-3: var(--quiet); }
+.sidebar { padding: 16px; border-left: 1px solid var(--line); min-width: 0; }
+.search { display: grid; gap: 7px; font-size: 11px; color: var(--quiet); }
+.summary { margin: 12px 0; font-size: 11px; color: var(--quiet); }
+.rows { display: grid; gap: 4px; max-height: 332px; overflow-y: auto; }
+.row { display: flex; flex-direction: column; gap: 5px; text-align: left; border: 1px solid transparent; border-radius: 7px; padding: 9px; font-size: 12px; }
+.row small { color: var(--quiet); font-size: 10px; }
+.row:hover, .row[aria-pressed=true] { border-color: var(--accent); background: var(--bg); }
+.pagination { margin-top: 12px; justify-content: space-between; gap: 5px; font-size: 10px; }
+.detail, .sample { margin-top: 14px; padding: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; font-size: 12px; line-height: 1.7; }
+.detail h4 { font-weight: 650; }
+.detail dl { display: grid; grid-template-columns: 140px 1fr; font-size: 11px; gap: 4px 10px; margin: 10px 0; }
+.detail dt { color: var(--quiet); }
+.detail dd { overflow-wrap: anywhere; }
+.sample strong { color: var(--accent); }
+.legend { margin-top: 12px; color: var(--quiet); font-size: 10px; }
+.legend span { display: flex; align-items: center; gap: 6px; }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: #16734e; }
+.amber { background: #b98222; }
+.notice { margin: 10px 0; color: var(--quiet); font-size: 11px; line-height: 1.7; }
+.error { color: var(--discrepancy, #b64c37); }
+.skeleton { margin: 10px 0; height: 20px; background: var(--line); border-radius: 4px; animation: breathe 1.5s ease-in-out infinite; }
+.licenses { font-size: 10px; margin-top: 12px; }
+.licenses a { text-decoration: underline; text-underline-offset: 2px; }
+.panel button:focus-visible, .panel input:focus-visible, .panel select:focus-visible, .panel a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@keyframes breathe { 50% { opacity: .4; } }
+@media (max-width: 767px) { .panel { padding: 15px; } .workspace { grid-template-columns: 1fr; } .canvas { height: 350px; } .sidebar { border-left: none; border-top: 1px solid var(--line); } .detail dl { grid-template-columns: 1fr; } .detail dd { margin-bottom: 7px; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }

@@ -1,0 +1,2476 @@
+{
+ "asOf": "2026-08-12",
+ "source": "erad.ng /demographics publication bundle",
+ "lgas": [
+  "ATAKUMOSA EAST",
+  "ATAKUMOSA WEST",
+  "AYEDAADE",
+  "AYEDIRE",
+  "BOLUWADURO",
+  "BORIPE",
+  "EDE NORTH",
+  "EDE SOUTH",
+  "EGBEDORE",
+  "EJIGBO",
+  "IFE CENTRAL",
+  "IFEDAYO",
+  "IFE EAST",
+  "IFELODUN",
+  "IFE NORTH",
+  "IFE SOUTH",
+  "ILA",
+  "ILESA EAST",
+  "ILESA WEST",
+  "IREPODUN",
+  "IREWOLE",
+  "ISOKAN",
+  "IWO",
+  "OBOKUN",
+  "ODO-OTIN",
+  "OLA-OLUWA",
+  "OLORUNDA",
+  "ORIADE",
+  "OROLU",
+  "OSOGBO"
+ ],
+ "gender": {
+  "ATAKUMOSA EAST": {
+   "female": 23243,
+   "male": 24524,
+   "total": 47767
+  },
+  "ATAKUMOSA WEST": {
+   "female": 20762,
+   "male": 23314,
+   "total": 44076
+  },
+  "AYEDAADE": {
+   "female": 40651,
+   "male": 36998,
+   "total": 77649
+  },
+  "AYEDIRE": {
+   "female": 23840,
+   "male": 21662,
+   "total": 45502
+  },
+  "BOLUWADURO": {
+   "female": 15169,
+   "male": 14628,
+   "total": 29797
+  },
+  "BORIPE": {
+   "female": 43050,
+   "male": 38017,
+   "total": 81067
+  },
+  "EDE NORTH": {
+   "female": 51709,
+   "male": 44935,
+   "total": 96644
+  },
+  "EDE SOUTH": {
+   "female": 35935,
+   "male": 31794,
+   "total": 67729
+  },
+  "EGBEDORE": {
+   "female": 35615,
+   "male": 31825,
+   "total": 67440
+  },
+  "EJIGBO": {
+   "female": 46156,
+   "male": 41520,
+   "total": 87676
+  },
+  "IFE CENTRAL": {
+   "female": 61371,
+   "male": 61083,
+   "total": 122454
+  },
+  "IFEDAYO": {
+   "female": 14550,
+   "male": 13811,
+   "total": 28361
+  },
+  "IFE EAST": {
+   "female": 70397,
+   "male": 58118,
+   "total": 128515
+  },
+  "IFELODUN": {
+   "female": 50451,
+   "male": 44419,
+   "total": 94870
+  },
+  "IFE NORTH": {
+   "female": 33001,
+   "male": 32717,
+   "total": 65718
+  },
+  "IFE SOUTH": {
+   "female": 32914,
+   "male": 33341,
+   "total": 66255
+  },
+  "ILA": {
+   "female": 31299,
+   "male": 26526,
+   "total": 57825
+  },
+  "ILESA EAST": {
+   "female": 48746,
+   "male": 40745,
+   "total": 89491
+  },
+  "ILESA WEST": {
+   "female": 47200,
+   "male": 39499,
+   "total": 86699
+  },
+  "IREPODUN": {
+   "female": 36303,
+   "male": 30828,
+   "total": 67131
+  },
+  "IREWOLE": {
+   "female": 51697,
+   "male": 44831,
+   "total": 96528
+  },
+  "ISOKAN": {
+   "female": 36076,
+   "male": 29303,
+   "total": 65379
+  },
+  "IWO": {
+   "female": 59788,
+   "male": 47026,
+   "total": 106814
+  },
+  "OBOKUN": {
+   "female": 32702,
+   "male": 31738,
+   "total": 64440
+  },
+  "ODO-OTIN": {
+   "female": 43170,
+   "male": 39404,
+   "total": 82574
+  },
+  "OLA-OLUWA": {
+   "female": 23247,
+   "male": 21514,
+   "total": 44761
+  },
+  "OLORUNDA": {
+   "female": 65842,
+   "male": 57221,
+   "total": 123063
+  },
+  "ORIADE": {
+   "female": 43510,
+   "male": 40773,
+   "total": 84283
+  },
+  "OROLU": {
+   "female": 27420,
+   "male": 23601,
+   "total": 51021
+  },
+  "OSOGBO": {
+   "female": 88955,
+   "male": 78749,
+   "total": 167704
+  }
+ },
+ "age": {
+  "ATAKUMOSA EAST": {
+   "sn": 1,
+   "state": "OSUN",
+   "lga": "ATAKUMOSA EAST",
+   "total": 47767,
+   "age18_35": 17341,
+   "age36_39": 4824,
+   "age40_44": 4998,
+   "age45_49": 4339,
+   "age50_54": 3818,
+   "age55_59": 3031,
+   "age60_64": 2168,
+   "age65_69": 2204,
+   "age70Plus": 5044
+  },
+  "ATAKUMOSA WEST": {
+   "sn": 2,
+   "state": "OSUN",
+   "lga": "ATAKUMOSA WEST",
+   "total": 44076,
+   "age18_35": 17098,
+   "age36_39": 4861,
+   "age40_44": 4999,
+   "age45_49": 3764,
+   "age50_54": 3305,
+   "age55_59": 2572,
+   "age60_64": 1894,
+   "age65_69": 1824,
+   "age70Plus": 3759
+  },
+  "AYEDAADE": {
+   "sn": 3,
+   "state": "OSUN",
+   "lga": "AYEDAADE",
+   "total": 77649,
+   "age18_35": 26558,
+   "age36_39": 8089,
+   "age40_44": 8672,
+   "age45_49": 7064,
+   "age50_54": 5572,
+   "age55_59": 4768,
+   "age60_64": 3482,
+   "age65_69": 3930,
+   "age70Plus": 9514
+  },
+  "AYEDIRE": {
+   "sn": 4,
+   "state": "OSUN",
+   "lga": "AYEDIRE",
+   "total": 45502,
+   "age18_35": 18169,
+   "age36_39": 4321,
+   "age40_44": 4496,
+   "age45_49": 3674,
+   "age50_54": 2807,
+   "age55_59": 2316,
+   "age60_64": 1797,
+   "age65_69": 2003,
+   "age70Plus": 5919
+  },
+  "BOLUWADURO": {
+   "sn": 5,
+   "state": "OSUN",
+   "lga": "BOLUWADURO",
+   "total": 29797,
+   "age18_35": 13371,
+   "age36_39": 2726,
+   "age40_44": 2886,
+   "age45_49": 2021,
+   "age50_54": 1691,
+   "age55_59": 1335,
+   "age60_64": 1086,
+   "age65_69": 1011,
+   "age70Plus": 3670
+  },
+  "BORIPE": {
+   "sn": 6,
+   "state": "OSUN",
+   "lga": "BORIPE",
+   "total": 81067,
+   "age18_35": 33514,
+   "age36_39": 10739,
+   "age40_44": 10505,
+   "age45_49": 6268,
+   "age50_54": 4488,
+   "age55_59": 3598,
+   "age60_64": 2594,
+   "age65_69": 2900,
+   "age70Plus": 6461
+  },
+  "EDE NORTH": {
+   "sn": 7,
+   "state": "OSUN",
+   "lga": "EDE NORTH",
+   "total": 96644,
+   "age18_35": 40630,
+   "age36_39": 11020,
+   "age40_44": 12299,
+   "age45_49": 8524,
+   "age50_54": 6147,
+   "age55_59": 4727,
+   "age60_64": 3525,
+   "age65_69": 3313,
+   "age70Plus": 6459
+  },
+  "EDE SOUTH": {
+   "sn": 8,
+   "state": "OSUN",
+   "lga": "EDE SOUTH",
+   "total": 67729,
+   "age18_35": 28411,
+   "age36_39": 7465,
+   "age40_44": 8184,
+   "age45_49": 5962,
+   "age50_54": 4295,
+   "age55_59": 3354,
+   "age60_64": 2394,
+   "age65_69": 2466,
+   "age70Plus": 5198
+  },
+  "EGBEDORE": {
+   "sn": 9,
+   "state": "OSUN",
+   "lga": "EGBEDORE",
+   "total": 67440,
+   "age18_35": 25646,
+   "age36_39": 7661,
+   "age40_44": 8399,
+   "age45_49": 6217,
+   "age50_54": 4685,
+   "age55_59": 3803,
+   "age60_64": 2956,
+   "age65_69": 2798,
+   "age70Plus": 5275
+  },
+  "EJIGBO": {
+   "sn": 10,
+   "state": "OSUN",
+   "lga": "EJIGBO",
+   "total": 87676,
+   "age18_35": 34971,
+   "age36_39": 8918,
+   "age40_44": 9109,
+   "age45_49": 7072,
+   "age50_54": 5756,
+   "age55_59": 4929,
+   "age60_64": 3783,
+   "age65_69": 3677,
+   "age70Plus": 9461
+  },
+  "IFE CENTRAL": {
+   "sn": 11,
+   "state": "OSUN",
+   "lga": "IFE CENTRAL",
+   "total": 122454,
+   "age18_35": 30381,
+   "age36_39": 18607,
+   "age40_44": 20477,
+   "age45_49": 14107,
+   "age50_54": 10041,
+   "age55_59": 7224,
+   "age60_64": 5325,
+   "age65_69": 5067,
+   "age70Plus": 11225
+  },
+  "IFEDAYO": {
+   "sn": 12,
+   "state": "OSUN",
+   "lga": "IFEDAYO",
+   "total": 28361,
+   "age18_35": 12812,
+   "age36_39": 2805,
+   "age40_44": 3042,
+   "age45_49": 2491,
+   "age50_54": 1688,
+   "age55_59": 1403,
+   "age60_64": 1003,
+   "age65_69": 977,
+   "age70Plus": 2140
+  },
+  "IFE EAST": {
+   "sn": 13,
+   "state": "OSUN",
+   "lga": "IFE EAST",
+   "total": 128515,
+   "age18_35": 39197,
+   "age36_39": 15252,
+   "age40_44": 17020,
+   "age45_49": 12944,
+   "age50_54": 10292,
+   "age55_59": 8116,
+   "age60_64": 5874,
+   "age65_69": 6239,
+   "age70Plus": 13581
+  },
+  "IFELODUN": {
+   "sn": 14,
+   "state": "OSUN",
+   "lga": "IFELODUN",
+   "total": 94870,
+   "age18_35": 35837,
+   "age36_39": 12006,
+   "age40_44": 12466,
+   "age45_49": 8658,
+   "age50_54": 6292,
+   "age55_59": 4831,
+   "age60_64": 3448,
+   "age65_69": 3651,
+   "age70Plus": 7681
+  },
+  "IFE NORTH": {
+   "sn": 15,
+   "state": "OSUN",
+   "lga": "IFE NORTH",
+   "total": 65718,
+   "age18_35": 22640,
+   "age36_39": 7380,
+   "age40_44": 7521,
+   "age45_49": 5902,
+   "age50_54": 5050,
+   "age55_59": 4059,
+   "age60_64": 2873,
+   "age65_69": 3196,
+   "age70Plus": 7097
+  },
+  "IFE SOUTH": {
+   "sn": 16,
+   "state": "OSUN",
+   "lga": "IFE SOUTH",
+   "total": 66255,
+   "age18_35": 20106,
+   "age36_39": 6451,
+   "age40_44": 7980,
+   "age45_49": 7025,
+   "age50_54": 6008,
+   "age55_59": 4857,
+   "age60_64": 3223,
+   "age65_69": 3219,
+   "age70Plus": 7386
+  },
+  "ILA": {
+   "sn": 17,
+   "state": "OSUN",
+   "lga": "ILA",
+   "total": 57825,
+   "age18_35": 24193,
+   "age36_39": 7608,
+   "age40_44": 6459,
+   "age45_49": 4191,
+   "age50_54": 3264,
+   "age55_59": 2664,
+   "age60_64": 1920,
+   "age65_69": 2004,
+   "age70Plus": 5522
+  },
+  "ILESA EAST": {
+   "sn": 18,
+   "state": "OSUN",
+   "lga": "ILESA EAST",
+   "total": 89491,
+   "age18_35": 29769,
+   "age36_39": 10241,
+   "age40_44": 11980,
+   "age45_49": 8241,
+   "age50_54": 6316,
+   "age55_59": 4988,
+   "age60_64": 4104,
+   "age65_69": 4017,
+   "age70Plus": 9835
+  },
+  "ILESA WEST": {
+   "sn": 19,
+   "state": "OSUN",
+   "lga": "ILESA WEST",
+   "total": 86699,
+   "age18_35": 28416,
+   "age36_39": 10063,
+   "age40_44": 12338,
+   "age45_49": 8341,
+   "age50_54": 6310,
+   "age55_59": 4956,
+   "age60_64": 3868,
+   "age65_69": 3734,
+   "age70Plus": 8673
+  },
+  "IREPODUN": {
+   "sn": 20,
+   "state": "OSUN",
+   "lga": "IREPODUN",
+   "total": 67131,
+   "age18_35": 29829,
+   "age36_39": 8025,
+   "age40_44": 8046,
+   "age45_49": 5512,
+   "age50_54": 3908,
+   "age55_59": 2838,
+   "age60_64": 2141,
+   "age65_69": 2027,
+   "age70Plus": 4805
+  },
+  "IREWOLE": {
+   "sn": 21,
+   "state": "OSUN",
+   "lga": "IREWOLE",
+   "total": 96528,
+   "age18_35": 37283,
+   "age36_39": 9215,
+   "age40_44": 10681,
+   "age45_49": 8679,
+   "age50_54": 7001,
+   "age55_59": 5612,
+   "age60_64": 3794,
+   "age65_69": 4403,
+   "age70Plus": 9860
+  },
+  "ISOKAN": {
+   "sn": 22,
+   "state": "OSUN",
+   "lga": "ISOKAN",
+   "total": 65379,
+   "age18_35": 24113,
+   "age36_39": 6624,
+   "age40_44": 7527,
+   "age45_49": 6661,
+   "age50_54": 5274,
+   "age55_59": 3896,
+   "age60_64": 2716,
+   "age65_69": 2849,
+   "age70Plus": 5719
+  },
+  "IWO": {
+   "sn": 23,
+   "state": "OSUN",
+   "lga": "IWO",
+   "total": 106814,
+   "age18_35": 40774,
+   "age36_39": 11563,
+   "age40_44": 11433,
+   "age45_49": 9120,
+   "age50_54": 7459,
+   "age55_59": 6020,
+   "age60_64": 4839,
+   "age65_69": 4749,
+   "age70Plus": 10857
+  },
+  "OBOKUN": {
+   "sn": 24,
+   "state": "OSUN",
+   "lga": "OBOKUN",
+   "total": 64440,
+   "age18_35": 24428,
+   "age36_39": 6980,
+   "age40_44": 7417,
+   "age45_49": 5081,
+   "age50_54": 4093,
+   "age55_59": 3562,
+   "age60_64": 2588,
+   "age65_69": 2700,
+   "age70Plus": 7591
+  },
+  "ODO-OTIN": {
+   "sn": 25,
+   "state": "OSUN",
+   "lga": "ODO-OTIN",
+   "total": 82574,
+   "age18_35": 32318,
+   "age36_39": 9314,
+   "age40_44": 8747,
+   "age45_49": 5994,
+   "age50_54": 4771,
+   "age55_59": 4147,
+   "age60_64": 3482,
+   "age65_69": 3870,
+   "age70Plus": 9931
+  },
+  "OLA-OLUWA": {
+   "sn": 26,
+   "state": "OSUN",
+   "lga": "OLA-OLUWA",
+   "total": 44761,
+   "age18_35": 19531,
+   "age36_39": 4280,
+   "age40_44": 4172,
+   "age45_49": 3538,
+   "age50_54": 2770,
+   "age55_59": 2392,
+   "age60_64": 1672,
+   "age65_69": 1909,
+   "age70Plus": 4497
+  },
+  "OLORUNDA": {
+   "sn": 27,
+   "state": "OSUN",
+   "lga": "OLORUNDA",
+   "total": 123063,
+   "age18_35": 39780,
+   "age36_39": 15055,
+   "age40_44": 18457,
+   "age45_49": 13503,
+   "age50_54": 9648,
+   "age55_59": 7280,
+   "age60_64": 5281,
+   "age65_69": 4935,
+   "age70Plus": 9124
+  },
+  "ORIADE": {
+   "sn": 28,
+   "state": "OSUN",
+   "lga": "ORIADE",
+   "total": 84283,
+   "age18_35": 31780,
+   "age36_39": 9364,
+   "age40_44": 9400,
+   "age45_49": 7161,
+   "age50_54": 5857,
+   "age55_59": 4834,
+   "age60_64": 3545,
+   "age65_69": 3635,
+   "age70Plus": 8707
+  },
+  "OROLU": {
+   "sn": 29,
+   "state": "OSUN",
+   "lga": "OROLU",
+   "total": 51021,
+   "age18_35": 25250,
+   "age36_39": 5664,
+   "age40_44": 5466,
+   "age45_49": 3820,
+   "age50_54": 2786,
+   "age55_59": 2127,
+   "age60_64": 1427,
+   "age65_69": 1450,
+   "age70Plus": 3031
+  },
+  "OSOGBO": {
+   "sn": 30,
+   "state": "OSUN",
+   "lga": "OSOGBO",
+   "total": 167704,
+   "age18_35": 52910,
+   "age36_39": 20829,
+   "age40_44": 25475,
+   "age45_49": 18379,
+   "age50_54": 13429,
+   "age55_59": 9773,
+   "age60_64": 7282,
+   "age65_69": 6378,
+   "age70Plus": 13249
+  }
+ },
+ "wards": {
+  "ATAKUMOSA EAST": [
+   {
+    "ward": "IWARA",
+    "delim": "29-01-01",
+    "total": 5390
+   },
+   {
+    "ward": "IGANGAN",
+    "delim": "29-01-02",
+    "total": 4152
+   },
+   {
+    "ward": "IPOLE",
+    "delim": "29-01-03",
+    "total": 4940
+   },
+   {
+    "ward": "IPERINDO",
+    "delim": "29-01-04",
+    "total": 7965
+   },
+   {
+    "ward": "ETI-ONI",
+    "delim": "29-01-05",
+    "total": 5223
+   },
+   {
+    "ward": "AYEGUNLE",
+    "delim": "29-01-06",
+    "total": 4291
+   },
+   {
+    "ward": "FOREST RESERVE  1",
+    "delim": "29-01-07",
+    "total": 3633
+   },
+   {
+    "ward": "FOREST RESERVE  II",
+    "delim": "29-01-08",
+    "total": 4174
+   },
+   {
+    "ward": "FAFORIJI",
+    "delim": "29-01-09",
+    "total": 3693
+   },
+   {
+    "ward": "AJEBANDELE",
+    "delim": "29-01-10",
+    "total": 4306
+   }
+  ],
+  "ATAKUMOSA WEST": [
+   {
+    "ward": "OSU I",
+    "delim": "29-02-01",
+    "total": 4728
+   },
+   {
+    "ward": "OSU II",
+    "delim": "29-02-02",
+    "total": 4323
+   },
+   {
+    "ward": "OSU  III",
+    "delim": "29-02-03",
+    "total": 4346
+   },
+   {
+    "ward": "IBODI",
+    "delim": "29-02-04",
+    "total": 4659
+   },
+   {
+    "ward": "IFELODUN",
+    "delim": "29-02-05",
+    "total": 3326
+   },
+   {
+    "ward": "ITAGUNMODI",
+    "delim": "29-02-06",
+    "total": 3464
+   },
+   {
+    "ward": "OKE BODE",
+    "delim": "29-02-07",
+    "total": 7304
+   },
+   {
+    "ward": "ISA OBI",
+    "delim": "29-02-08",
+    "total": 2539
+   },
+   {
+    "ward": "MUROKO",
+    "delim": "29-02-09",
+    "total": 3324
+   },
+   {
+    "ward": "IFEWARA  I",
+    "delim": "29-02-10",
+    "total": 3003
+   },
+   {
+    "ward": "IFEWARA  II",
+    "delim": "29-02-11",
+    "total": 3060
+   }
+  ],
+  "AYEDAADE": [
+   {
+    "ward": "BALOGUN",
+    "delim": "29-03-01",
+    "total": 6118
+   },
+   {
+    "ward": "OTUN BALOGUN",
+    "delim": "29-03-02",
+    "total": 6429
+   },
+   {
+    "ward": "OLUFI",
+    "delim": "29-03-03",
+    "total": 6182
+   },
+   {
+    "ward": "OTUN-OLUFI",
+    "delim": "29-03-04",
+    "total": 11256
+   },
+   {
+    "ward": "IJEGBE/OKE-ESO/OKE-OWU IJUGBE",
+    "delim": "29-03-05",
+    "total": 9954
+   },
+   {
+    "ward": "LAGERE/AMOLA",
+    "delim": "29-03-06",
+    "total": 9508
+   },
+   {
+    "ward": "GBONGAN RURAL",
+    "delim": "29-03-07",
+    "total": 5527
+   },
+   {
+    "ward": "ODE-OMU RURAL",
+    "delim": "29-03-08",
+    "total": 4839
+   },
+   {
+    "ward": "OBALUFON",
+    "delim": "29-03-09",
+    "total": 3703
+   },
+   {
+    "ward": "ANLUGBUA",
+    "delim": "29-03-10",
+    "total": 8421
+   },
+   {
+    "ward": "ARAROMI-OWU",
+    "delim": "29-03-11",
+    "total": 5712
+   }
+  ],
+  "AYEDIRE": [
+   {
+    "ward": "OLUPONNA  1",
+    "delim": "29-04-01",
+    "total": 4755
+   },
+   {
+    "ward": "OLUPONNA  1I",
+    "delim": "29-04-02",
+    "total": 4833
+   },
+   {
+    "ward": "OLUPONNA  1II",
+    "delim": "29-04-03",
+    "total": 4256
+   },
+   {
+    "ward": "OKE-OSUN",
+    "delim": "29-04-04",
+    "total": 6037
+   },
+   {
+    "ward": "ILEOGBO  I",
+    "delim": "29-04-05",
+    "total": 4462
+   },
+   {
+    "ward": "ILEOGBO  II",
+    "delim": "29-04-06",
+    "total": 4460
+   },
+   {
+    "ward": "ILEOGBO  III",
+    "delim": "29-04-07",
+    "total": 4303
+   },
+   {
+    "ward": "ILEOGBO  IV",
+    "delim": "29-04-08",
+    "total": 4317
+   },
+   {
+    "ward": "KUTA  I",
+    "delim": "29-04-09",
+    "total": 4128
+   },
+   {
+    "ward": "KUTA  II",
+    "delim": "29-04-10",
+    "total": 3951
+   }
+  ],
+  "BOLUWADURO": [
+   {
+    "ward": "OKE-OMI OTAN",
+    "delim": "29-05-01",
+    "total": 2927
+   },
+   {
+    "ward": "OKE ODE OTAN",
+    "delim": "29-05-02",
+    "total": 2459
+   },
+   {
+    "ward": "OKE-OTAN",
+    "delim": "29-05-03",
+    "total": 2816
+   },
+   {
+    "ward": "GBELERU OBAALA I",
+    "delim": "29-05-04",
+    "total": 2920
+   },
+   {
+    "ward": "GBELERU OBAALA II",
+    "delim": "29-05-05",
+    "total": 3346
+   },
+   {
+    "ward": "OBALA ILORO",
+    "delim": "29-05-06",
+    "total": 2714
+   },
+   {
+    "ward": "ERIPA",
+    "delim": "29-05-07",
+    "total": 3540
+   },
+   {
+    "ward": "OKE-IRUN",
+    "delim": "29-05-08",
+    "total": 1902
+   },
+   {
+    "ward": "IRESI  I",
+    "delim": "29-05-09",
+    "total": 3612
+   },
+   {
+    "ward": "IRESI  II",
+    "delim": "29-05-10",
+    "total": 3561
+   }
+  ],
+  "BORIPE": [
+   {
+    "ward": "OLOTI IRAGBIJI",
+    "delim": "29-06-01",
+    "total": 9932
+   },
+   {
+    "ward": "OJA - OBA",
+    "delim": "29-06-02",
+    "total": 6906
+   },
+   {
+    "ward": "COLLEGE/EGBADA ROAD",
+    "delim": "29-06-03",
+    "total": 13784
+   },
+   {
+    "ward": "ISALE-OYO",
+    "delim": "29-06-04",
+    "total": 7276
+   },
+   {
+    "ward": "AGBA",
+    "delim": "29-06-05",
+    "total": 5688
+   },
+   {
+    "ward": "ORORUWO",
+    "delim": "29-06-06",
+    "total": 4543
+   },
+   {
+    "ward": "ADA I",
+    "delim": "29-06-07",
+    "total": 5200
+   },
+   {
+    "ward": "ADA II",
+    "delim": "29-06-08",
+    "total": 5977
+   },
+   {
+    "ward": "ISALE ASA IREE",
+    "delim": "29-06-09",
+    "total": 8577
+   },
+   {
+    "ward": "OKE ESA/OKE OGI",
+    "delim": "29-06-10",
+    "total": 6890
+   },
+   {
+    "ward": "OKE AREE",
+    "delim": "29-06-11",
+    "total": 6294
+   }
+  ],
+  "EDE NORTH": [
+   {
+    "ward": "OLABA/ATAPARA",
+    "delim": "29-07-01",
+    "total": 7681
+   },
+   {
+    "ward": "ABOGUNDE/SAGBA",
+    "delim": "29-07-02",
+    "total": 12392
+   },
+   {
+    "ward": "OLOGUN/AGBAAKIN",
+    "delim": "29-07-03",
+    "total": 7956
+   },
+   {
+    "ward": "OLUSOKUN",
+    "delim": "29-07-04",
+    "total": 10043
+   },
+   {
+    "ward": "ALUSEKERE",
+    "delim": "29-07-05",
+    "total": 17830
+   },
+   {
+    "ward": "SABO/AGBONGBE I",
+    "delim": "29-07-06",
+    "total": 7440
+   },
+   {
+    "ward": "SABO/AGBONGBE II",
+    "delim": "29-07-07",
+    "total": 10664
+   },
+   {
+    "ward": "ISIBO/BUARI-ISOLA",
+    "delim": "29-07-08",
+    "total": 7169
+   },
+   {
+    "ward": "APASO",
+    "delim": "29-07-09",
+    "total": 5387
+   },
+   {
+    "ward": "ASUNMO",
+    "delim": "29-07-10",
+    "total": 5598
+   },
+   {
+    "ward": "BARA EJEMU",
+    "delim": "29-07-11",
+    "total": 4484
+   }
+  ],
+  "EDE SOUTH": [
+   {
+    "ward": "BABANLA/AGATE",
+    "delim": "29-08-01",
+    "total": 7658
+   },
+   {
+    "ward": "KUYE",
+    "delim": "29-08-02",
+    "total": 3714
+   },
+   {
+    "ward": "JAGUN/JAGUN",
+    "delim": "29-08-03",
+    "total": 10382
+   },
+   {
+    "ward": "ALAJUE I",
+    "delim": "29-08-04",
+    "total": 17343
+   },
+   {
+    "ward": "ALAJUE II",
+    "delim": "29-08-05",
+    "total": 6293
+   },
+   {
+    "ward": "OLODAN",
+    "delim": "29-08-06",
+    "total": 2981
+   },
+   {
+    "ward": "BABASANYA",
+    "delim": "29-08-07",
+    "total": 4757
+   },
+   {
+    "ward": "SEKONA",
+    "delim": "29-08-08",
+    "total": 6601
+   },
+   {
+    "ward": "OLOKI/AKODA",
+    "delim": "29-08-09",
+    "total": 4556
+   },
+   {
+    "ward": "LOOGUN",
+    "delim": "29-08-10",
+    "total": 3444
+   }
+  ],
+  "EGBEDORE": [
+   {
+    "ward": "AWO/ABUDO",
+    "delim": "29-09-01",
+    "total": 3606
+   },
+   {
+    "ward": "ARA I",
+    "delim": "29-09-02",
+    "total": 4086
+   },
+   {
+    "ward": "ARA II",
+    "delim": "29-09-03",
+    "total": 4993
+   },
+   {
+    "ward": "IDO-OSUN",
+    "delim": "29-09-04",
+    "total": 10799
+   },
+   {
+    "ward": "IRA GBERI I",
+    "delim": "29-09-05",
+    "total": 2960
+   },
+   {
+    "ward": "IRA GBERI II",
+    "delim": "29-09-06",
+    "total": 3467
+   },
+   {
+    "ward": "IWOYE/IDOO/ORIGO",
+    "delim": "29-09-07",
+    "total": 4305
+   },
+   {
+    "ward": "IKOTUN",
+    "delim": "29-09-08",
+    "total": 2417
+   },
+   {
+    "ward": "OJO/ARO",
+    "delim": "29-09-09",
+    "total": 3280
+   },
+   {
+    "ward": "OKINNI/OLORUNSOGO/OFATEDO",
+    "delim": "29-09-10",
+    "total": 27527
+   }
+  ],
+  "EJIGBO": [
+   {
+    "ward": "ELEJIGBO 'A'",
+    "delim": "29-10-01",
+    "total": 6258
+   },
+   {
+    "ward": "ELEJIGBO 'B'/OSOLO",
+    "delim": "29-10-02",
+    "total": 13807
+   },
+   {
+    "ward": "ELEJIGBO 'C'/MAPO",
+    "delim": "29-10-03",
+    "total": 7911
+   },
+   {
+    "ward": "ELEJIGBO 'D'/EJEMU",
+    "delim": "29-10-04",
+    "total": 9599
+   },
+   {
+    "ward": "ELEJIGBO/AYEGBOGBO",
+    "delim": "29-10-05",
+    "total": 7295
+   },
+   {
+    "ward": "OLA/AYE/AGURODO",
+    "delim": "29-10-06",
+    "total": 6540
+   },
+   {
+    "ward": "IFEODAN 'A'/OWU-ILE",
+    "delim": "29-10-07",
+    "total": 5583
+   },
+   {
+    "ward": "IFEODAN 'B'/MASIFA",
+    "delim": "29-10-08",
+    "total": 8464
+   },
+   {
+    "ward": "ILAWO/ISOKO/ISUNDUNRIN",
+    "delim": "29-10-09",
+    "total": 8561
+   },
+   {
+    "ward": "INISA I/AATO/IGBON",
+    "delim": "29-10-10",
+    "total": 6866
+   },
+   {
+    "ward": "INISA II/AFAAKE/AYEGUNLE",
+    "delim": "29-10-11",
+    "total": 6792
+   }
+  ],
+  "IFE CENTRAL": [
+   {
+    "ward": "ILARE I",
+    "delim": "29-11-01",
+    "total": 12917
+   },
+   {
+    "ward": "ILARE II",
+    "delim": "29-11-02",
+    "total": 8712
+   },
+   {
+    "ward": "ILARE III",
+    "delim": "29-11-03",
+    "total": 8242
+   },
+   {
+    "ward": "ILARE IV",
+    "delim": "29-11-04",
+    "total": 11102
+   },
+   {
+    "ward": "IREMO/AJEBANDELE",
+    "delim": "29-11-05",
+    "total": 16626
+   },
+   {
+    "ward": "IREMO II (ELEYELE)",
+    "delim": "29-11-06",
+    "total": 13078
+   },
+   {
+    "ward": "IREMO III",
+    "delim": "29-11-07",
+    "total": 12291
+   },
+   {
+    "ward": "IREMO IV",
+    "delim": "29-11-08",
+    "total": 6542
+   },
+   {
+    "ward": "IREMO V",
+    "delim": "29-11-09",
+    "total": 10835
+   },
+   {
+    "ward": "AKARABATA",
+    "delim": "29-11-10",
+    "total": 8271
+   },
+   {
+    "ward": "MOORE OJAJA",
+    "delim": "29-11-11",
+    "total": 13838
+   }
+  ],
+  "IFEDAYO": [
+   {
+    "ward": "OYI",
+    "delim": "29-12-01",
+    "total": 3715
+   },
+   {
+    "ward": "AYETORO",
+    "delim": "29-12-02",
+    "total": 3138
+   },
+   {
+    "ward": "ISINMI",
+    "delim": "29-12-03",
+    "total": 3075
+   },
+   {
+    "ward": "BALOGUN",
+    "delim": "29-12-04",
+    "total": 2960
+   },
+   {
+    "ward": "OBAALE",
+    "delim": "29-12-05",
+    "total": 3255
+   },
+   {
+    "ward": "AWORO/OKE-ILA RURAL",
+    "delim": "29-12-06",
+    "total": 2567
+   },
+   {
+    "ward": "ASAONI",
+    "delim": "29-12-07",
+    "total": 2382
+   },
+   {
+    "ward": "CO-OPERATIVE",
+    "delim": "29-12-08",
+    "total": 2610
+   },
+   {
+    "ward": "AKESIN",
+    "delim": "29-12-09",
+    "total": 2395
+   },
+   {
+    "ward": "TEMIDIRE",
+    "delim": "29-12-10",
+    "total": 2264
+   }
+  ],
+  "IFE EAST": [
+   {
+    "ward": "MOORE",
+    "delim": "29-13-01",
+    "total": 15335
+   },
+   {
+    "ward": "ILODE  I",
+    "delim": "29-13-02",
+    "total": 8388
+   },
+   {
+    "ward": "ILODE  II",
+    "delim": "29-13-03",
+    "total": 8310
+   },
+   {
+    "ward": "OKEREWE  I",
+    "delim": "29-13-04",
+    "total": 11294
+   },
+   {
+    "ward": "OKEREWE  II",
+    "delim": "29-13-05",
+    "total": 8235
+   },
+   {
+    "ward": "OKEREWE  III",
+    "delim": "29-13-06",
+    "total": 13216
+   },
+   {
+    "ward": "YEKEMI",
+    "delim": "29-13-07",
+    "total": 6156
+   },
+   {
+    "ward": "MODAKEKE I",
+    "delim": "29-13-08",
+    "total": 17661
+   },
+   {
+    "ward": "MODAKEKE  II",
+    "delim": "29-13-09",
+    "total": 18723
+   },
+   {
+    "ward": "MODAKEKE  III",
+    "delim": "29-13-10",
+    "total": 21197
+   }
+  ],
+  "IFELODUN": [
+   {
+    "ward": "EESA IKIRUN",
+    "delim": "29-14-01",
+    "total": 7129
+   },
+   {
+    "ward": "AMOLA IKIRUN",
+    "delim": "29-14-02",
+    "total": 6217
+   },
+   {
+    "ward": "OWODE IKIRUN",
+    "delim": "29-14-03",
+    "total": 9088
+   },
+   {
+    "ward": "ISALE/OKE AFO",
+    "delim": "29-14-04",
+    "total": 10446
+   },
+   {
+    "ward": "IKIRUN RURAL",
+    "delim": "29-14-05",
+    "total": 7423
+   },
+   {
+    "ward": "STATION ROAD, IKIRUN",
+    "delim": "29-14-06",
+    "total": 11444
+   },
+   {
+    "ward": "OKEBA IKIRUN",
+    "delim": "29-14-07",
+    "total": 13631
+   },
+   {
+    "ward": "OLONDE IKIRUN",
+    "delim": "29-14-08",
+    "total": 8488
+   },
+   {
+    "ward": "IBA  I",
+    "delim": "29-14-09",
+    "total": 3461
+   },
+   {
+    "ward": "IBA  II",
+    "delim": "29-14-10",
+    "total": 3377
+   },
+   {
+    "ward": "OBAGUN",
+    "delim": "29-14-11",
+    "total": 7555
+   },
+   {
+    "ward": "EKOENDE/EKO AJALA",
+    "delim": "29-14-12",
+    "total": 6611
+   }
+  ],
+  "IFE NORTH": [
+   {
+    "ward": "ASIPA/AKINLALU",
+    "delim": "29-15-01",
+    "total": 7037
+   },
+   {
+    "ward": "EDUNABON  I",
+    "delim": "29-15-02",
+    "total": 5527
+   },
+   {
+    "ward": "EDUNABON  II",
+    "delim": "29-15-03",
+    "total": 5261
+   },
+   {
+    "ward": "FAMIA",
+    "delim": "29-15-04",
+    "total": 5130
+   },
+   {
+    "ward": "YAKOYO",
+    "delim": "29-15-05",
+    "total": 4562
+   },
+   {
+    "ward": "IPETUMODU  I",
+    "delim": "29-15-06",
+    "total": 9870
+   },
+   {
+    "ward": "IPETUMODU  II",
+    "delim": "29-15-07",
+    "total": 12124
+   },
+   {
+    "ward": "MORO",
+    "delim": "29-15-08",
+    "total": 8324
+   },
+   {
+    "ward": "OYERE I",
+    "delim": "29-15-09",
+    "total": 3687
+   },
+   {
+    "ward": "OYERE - II",
+    "delim": "29-15-10",
+    "total": 4196
+   }
+  ],
+  "IFE SOUTH": [
+   {
+    "ward": "AYESAN",
+    "delim": "29-16-01",
+    "total": 5532
+   },
+   {
+    "ward": "IKIJA  I",
+    "delim": "29-16-02",
+    "total": 3477
+   },
+   {
+    "ward": "IKIJA  II",
+    "delim": "29-16-03",
+    "total": 4106
+   },
+   {
+    "ward": "AARE",
+    "delim": "29-16-04",
+    "total": 6698
+   },
+   {
+    "ward": "MEFOWORADE",
+    "delim": "29-16-05",
+    "total": 7768
+   },
+   {
+    "ward": "OKE OWENA",
+    "delim": "29-16-06",
+    "total": 5222
+   },
+   {
+    "ward": "OLODE",
+    "delim": "29-16-07",
+    "total": 12282
+   },
+   {
+    "ward": "OSI",
+    "delim": "29-16-08",
+    "total": 4879
+   },
+   {
+    "ward": "KERE",
+    "delim": "29-16-09",
+    "total": 5881
+   },
+   {
+    "ward": "ABIRI OGUDU",
+    "delim": "29-16-10",
+    "total": 4144
+   },
+   {
+    "ward": "AYE",
+    "delim": "29-16-11",
+    "total": 6266
+   }
+  ],
+  "ILA": [
+   {
+    "ward": "EJIGBO  I",
+    "delim": "29-17-01",
+    "total": 6504
+   },
+   {
+    "ward": "EJIGBO  II",
+    "delim": "29-17-02",
+    "total": 4115
+   },
+   {
+    "ward": "EJIGBO  III",
+    "delim": "29-17-03",
+    "total": 6276
+   },
+   {
+    "ward": "ISEDO  I",
+    "delim": "29-17-04",
+    "total": 6196
+   },
+   {
+    "ward": "ISEDO  II",
+    "delim": "29-17-05",
+    "total": 4892
+   },
+   {
+    "ward": "IPERIN",
+    "delim": "29-17-06",
+    "total": 8810
+   },
+   {
+    "ward": "EYINDI",
+    "delim": "29-17-07",
+    "total": 3461
+   },
+   {
+    "ward": "OKE OLA",
+    "delim": "29-17-08",
+    "total": 5383
+   },
+   {
+    "ward": "OKE EDE",
+    "delim": "29-17-09",
+    "total": 4292
+   },
+   {
+    "ward": "EYINDI/IPERIN",
+    "delim": "29-17-10",
+    "total": 3543
+   },
+   {
+    "ward": "AJABA/EDEMOSI/ABA ORANGUN",
+    "delim": "29-17-11",
+    "total": 4353
+   }
+  ],
+  "ILESA EAST": [
+   {
+    "ward": "OKESA",
+    "delim": "29-18-01",
+    "total": 6121
+   },
+   {
+    "ward": "IMO",
+    "delim": "29-18-02",
+    "total": 11168
+   },
+   {
+    "ward": "IFOSAN/OKE-ESO",
+    "delim": "29-18-03",
+    "total": 4973
+   },
+   {
+    "ward": "ITISIN/OGUDU",
+    "delim": "29-18-04",
+    "total": 3644
+   },
+   {
+    "ward": "IJAMO",
+    "delim": "29-18-05",
+    "total": 5728
+   },
+   {
+    "ward": "UPPER & LOWER IJOKA",
+    "delim": "29-18-06",
+    "total": 5912
+   },
+   {
+    "ward": "ILORO/ROYE",
+    "delim": "29-18-07",
+    "total": 7658
+   },
+   {
+    "ward": "ISARE",
+    "delim": "29-18-08",
+    "total": 7585
+   },
+   {
+    "ward": "ILERIN",
+    "delim": "29-18-09",
+    "total": 13096
+   },
+   {
+    "ward": "BOLORUNDURO",
+    "delim": "29-18-10",
+    "total": 14904
+   },
+   {
+    "ward": "BILADU",
+    "delim": "29-18-11",
+    "total": 8702
+   }
+  ],
+  "ILESA WEST": [
+   {
+    "ward": "ITAKOGUN/UPPER EGBE-IDI",
+    "delim": "29-19-01",
+    "total": 5395
+   },
+   {
+    "ward": "LOWER EGBE-IDI",
+    "delim": "29-19-02",
+    "total": 7721
+   },
+   {
+    "ward": "UPPER/LOWER IGBOGI",
+    "delim": "29-19-03",
+    "total": 7605
+   },
+   {
+    "ward": "OMOFE/IDASA",
+    "delim": "29-19-04",
+    "total": 8380
+   },
+   {
+    "ward": "ISOKUN",
+    "delim": "29-19-05",
+    "total": 13731
+   },
+   {
+    "ward": "IKOYI / IKOTI ARAROMI",
+    "delim": "29-19-06",
+    "total": 8846
+   },
+   {
+    "ward": "ILAJE",
+    "delim": "29-19-07",
+    "total": 11980
+   },
+   {
+    "ward": "ISIDA/ADETI",
+    "delim": "29-19-08",
+    "total": 6325
+   },
+   {
+    "ward": "EREJA",
+    "delim": "29-19-09",
+    "total": 7743
+   },
+   {
+    "ward": "AYESO",
+    "delim": "29-19-10",
+    "total": 8973
+   }
+  ],
+  "IREPODUN": [
+   {
+    "ward": "OLOBU 'A'",
+    "delim": "29-20-01",
+    "total": 4625
+   },
+   {
+    "ward": "OLOBU 'B'",
+    "delim": "29-20-02",
+    "total": 8734
+   },
+   {
+    "ward": "OLOBU 'C'",
+    "delim": "29-20-03",
+    "total": 4923
+   },
+   {
+    "ward": "OLOBU 'D'",
+    "delim": "29-20-04",
+    "total": 8631
+   },
+   {
+    "ward": "BARA 'A'",
+    "delim": "29-20-05",
+    "total": 7460
+   },
+   {
+    "ward": "BARA 'B'",
+    "delim": "29-20-06",
+    "total": 9378
+   },
+   {
+    "ward": "ELERIN 'A'",
+    "delim": "29-20-07",
+    "total": 4741
+   },
+   {
+    "ward": "ELERIN 'B'",
+    "delim": "29-20-08",
+    "total": 4169
+   },
+   {
+    "ward": "ELERIN 'C'",
+    "delim": "29-20-09",
+    "total": 5817
+   },
+   {
+    "ward": "ELERIN 'D'",
+    "delim": "29-20-10",
+    "total": 4401
+   },
+   {
+    "ward": "ELERIN 'E'",
+    "delim": "29-20-11",
+    "total": 4252
+   }
+  ],
+  "IREWOLE": [
+   {
+    "ward": "IKIRE 'A'",
+    "delim": "29-21-01",
+    "total": 7690
+   },
+   {
+    "ward": "IKIRE 'B'",
+    "delim": "29-21-02",
+    "total": 5291
+   },
+   {
+    "ward": "IKIRE 'C'",
+    "delim": "29-21-03",
+    "total": 6529
+   },
+   {
+    "ward": "IKIRE 'D'",
+    "delim": "29-21-04",
+    "total": 8052
+   },
+   {
+    "ward": "IKIRE 'E'",
+    "delim": "29-21-05",
+    "total": 11305
+   },
+   {
+    "ward": "IKIRE 'F'",
+    "delim": "29-21-06",
+    "total": 10308
+   },
+   {
+    "ward": "IKIRE 'G'",
+    "delim": "29-21-07",
+    "total": 5922
+   },
+   {
+    "ward": "IKIRE 'H'",
+    "delim": "29-21-08",
+    "total": 7591
+   },
+   {
+    "ward": "IKIRE 'I'",
+    "delim": "29-21-09",
+    "total": 14079
+   },
+   {
+    "ward": "IKIRE 'J'",
+    "delim": "29-21-10",
+    "total": 9090
+   },
+   {
+    "ward": "IKIRE 'K'",
+    "delim": "29-21-11",
+    "total": 10671
+   }
+  ],
+  "ISOKAN": [
+   {
+    "ward": "OLUKOYI (OJA-OSUN)",
+    "delim": "29-22-01",
+    "total": 5630
+   },
+   {
+    "ward": "OSA IKOYI (OLOKE)",
+    "delim": "29-22-02",
+    "total": 5860
+   },
+   {
+    "ward": "ASALU IKOYI",
+    "delim": "29-22-03",
+    "total": 6903
+   },
+   {
+    "ward": "ORANRAN WARD",
+    "delim": "29-22-04",
+    "total": 4632
+   },
+   {
+    "ward": "IDOGUN WARD",
+    "delim": "29-22-05",
+    "total": 4769
+   },
+   {
+    "ward": "ALAPOMU  I (ODO-OSUN)",
+    "delim": "29-22-06",
+    "total": 6970
+   },
+   {
+    "ward": "ALAPOMU  II",
+    "delim": "29-22-07",
+    "total": 5080
+   },
+   {
+    "ward": "ASALU (MOGIMOGI)",
+    "delim": "29-22-08",
+    "total": 9702
+   },
+   {
+    "ward": "OOSA ADIFA",
+    "delim": "29-22-09",
+    "total": 6983
+   },
+   {
+    "ward": "AWALA  I",
+    "delim": "29-22-10",
+    "total": 4494
+   },
+   {
+    "ward": "AWALA  II",
+    "delim": "29-22-11",
+    "total": 4356
+   }
+  ],
+  "IWO": [
+   {
+    "ward": "ISALE OBA  I",
+    "delim": "29-23-01",
+    "total": 5399
+   },
+   {
+    "ward": "ISALE OBA  II",
+    "delim": "29-23-02",
+    "total": 5031
+   },
+   {
+    "ward": "ISALE OBA  III",
+    "delim": "29-23-03",
+    "total": 9145
+   },
+   {
+    "ward": "ISALE OBA  IV",
+    "delim": "29-23-04",
+    "total": 7233
+   },
+   {
+    "ward": "MOLETE  I",
+    "delim": "29-23-05",
+    "total": 6240
+   },
+   {
+    "ward": "MOLETE  II",
+    "delim": "29-23-06",
+    "total": 7489
+   },
+   {
+    "ward": "MOLETE  III",
+    "delim": "29-23-07",
+    "total": 9542
+   },
+   {
+    "ward": "OKE-ADAN  I",
+    "delim": "29-23-08",
+    "total": 4824
+   },
+   {
+    "ward": "OKE-ADAN  II",
+    "delim": "29-23-09",
+    "total": 6579
+   },
+   {
+    "ward": "OKE-ADAN  III",
+    "delim": "29-23-10",
+    "total": 11595
+   },
+   {
+    "ward": "GIDIGBO  I",
+    "delim": "29-23-11",
+    "total": 5787
+   },
+   {
+    "ward": "GIDIGBO  II",
+    "delim": "29-23-12",
+    "total": 6884
+   },
+   {
+    "ward": "GIDIGBO  III",
+    "delim": "29-23-13",
+    "total": 7459
+   },
+   {
+    "ward": "OKE-OBA  I",
+    "delim": "29-23-14",
+    "total": 4304
+   },
+   {
+    "ward": "OKE-OBA  II",
+    "delim": "29-23-15",
+    "total": 9303
+   }
+  ],
+  "OBOKUN": [
+   {
+    "ward": "IBOKUN",
+    "delim": "29-24-01",
+    "total": 9766
+   },
+   {
+    "ward": "IPETU-ILE/ADAOWODE",
+    "delim": "29-24-02",
+    "total": 4855
+   },
+   {
+    "ward": "ILAHUN/IKINYINWA",
+    "delim": "29-24-03",
+    "total": 3591
+   },
+   {
+    "ward": "ILASE/IDOMINASI",
+    "delim": "29-24-04",
+    "total": 10605
+   },
+   {
+    "ward": "EESUN/IDOOKO",
+    "delim": "29-24-05",
+    "total": 4926
+   },
+   {
+    "ward": "IMESI-ILE",
+    "delim": "29-24-06",
+    "total": 4706
+   },
+   {
+    "ward": "ESA-OKE",
+    "delim": "29-24-07",
+    "total": 13290
+   },
+   {
+    "ward": "OTAN-ILE",
+    "delim": "29-24-08",
+    "total": 4595
+   },
+   {
+    "ward": "ESA - ODO",
+    "delim": "29-24-09",
+    "total": 3758
+   },
+   {
+    "ward": "ILARE",
+    "delim": "29-24-10",
+    "total": 4348
+   }
+  ],
+  "ODO-OTIN": [
+   {
+    "ward": "OBA OJOMU",
+    "delim": "29-25-01",
+    "total": 7989
+   },
+   {
+    "ward": "BAALE",
+    "delim": "29-25-02",
+    "total": 6267
+   },
+   {
+    "ward": "IGBAYE",
+    "delim": "29-25-03",
+    "total": 5463
+   },
+   {
+    "ward": "FAJI/OPETE",
+    "delim": "29-25-04",
+    "total": 3405
+   },
+   {
+    "ward": "EKOSIN/IYEKU",
+    "delim": "29-25-05",
+    "total": 6377
+   },
+   {
+    "ward": "ORE/AGBEYE",
+    "delim": "29-25-06",
+    "total": 6175
+   },
+   {
+    "ward": "IJABE/ILA ODO",
+    "delim": "29-25-07",
+    "total": 7132
+   },
+   {
+    "ward": "OKUA/EKUSA",
+    "delim": "29-25-08",
+    "total": 4609
+   },
+   {
+    "ward": "ASI/ASABA",
+    "delim": "29-25-09",
+    "total": 2853
+   },
+   {
+    "ward": "OLUNISA",
+    "delim": "29-25-10",
+    "total": 7871
+   },
+   {
+    "ward": "OLUKOTUN",
+    "delim": "29-25-11",
+    "total": 4427
+   },
+   {
+    "ward": "ESA OTUN BAALE ODE",
+    "delim": "29-25-12",
+    "total": 5157
+   },
+   {
+    "ward": "JAGUN OSI BALE ODE",
+    "delim": "29-25-13",
+    "total": 5258
+   },
+   {
+    "ward": "OLOYAN ELEMOSHO / ESA",
+    "delim": "29-25-14",
+    "total": 4532
+   },
+   {
+    "ward": "OSOLO/OPARIN/OLA",
+    "delim": "29-25-15",
+    "total": 5059
+   }
+  ],
+  "OLA-OLUWA": [
+   {
+    "ward": "TELEMU",
+    "delim": "29-26-01",
+    "total": 4140
+   },
+   {
+    "ward": "ASAMU/ILEMOWU",
+    "delim": "29-26-02",
+    "total": 3538
+   },
+   {
+    "ward": "OGBAAGBA  I",
+    "delim": "29-26-03",
+    "total": 4042
+   },
+   {
+    "ward": "OGBAAGBA  II",
+    "delim": "29-26-04",
+    "total": 3525
+   },
+   {
+    "ward": "IKIRE ILE/IWARA",
+    "delim": "29-26-05",
+    "total": 5000
+   },
+   {
+    "ward": "ISERO/IKONIFIN",
+    "delim": "29-26-06",
+    "total": 4791
+   },
+   {
+    "ward": "OBAMORO/ILE OGO",
+    "delim": "29-26-07",
+    "total": 4264
+   },
+   {
+    "ward": "BODE-OSI",
+    "delim": "29-26-08",
+    "total": 4871
+   },
+   {
+    "ward": "AJAGBA/IWOOKE",
+    "delim": "29-26-09",
+    "total": 4015
+   },
+   {
+    "ward": "ASA AJAGUNLASE",
+    "delim": "29-26-10",
+    "total": 6575
+   }
+  ],
+  "OLORUNDA": [
+   {
+    "ward": "AGOWANDE",
+    "delim": "29-27-01",
+    "total": 22519
+   },
+   {
+    "ward": "BALOGUN",
+    "delim": "29-27-02",
+    "total": 9320
+   },
+   {
+    "ward": "AKOGUN",
+    "delim": "29-27-03",
+    "total": 8261
+   },
+   {
+    "ward": "ATELEWO",
+    "delim": "29-27-04",
+    "total": 8043
+   },
+   {
+    "ward": "OWOOPE",
+    "delim": "29-27-05",
+    "total": 9417
+   },
+   {
+    "ward": "OWODE  I",
+    "delim": "29-27-06",
+    "total": 8935
+   },
+   {
+    "ward": "OWODE  II",
+    "delim": "29-27-07",
+    "total": 7827
+   },
+   {
+    "ward": "AYETORO",
+    "delim": "29-27-08",
+    "total": 31578
+   },
+   {
+    "ward": "OBA-ILE",
+    "delim": "29-27-09",
+    "total": 6157
+   },
+   {
+    "ward": "OBA OKE",
+    "delim": "29-27-10",
+    "total": 6225
+   },
+   {
+    "ward": "ILIE",
+    "delim": "29-27-11",
+    "total": 4781
+   }
+  ],
+  "ORIADE": [
+   {
+    "ward": "ERIN-OKE",
+    "delim": "29-28-01",
+    "total": 4631
+   },
+   {
+    "ward": "ERIN-IJESA",
+    "delim": "29-28-02",
+    "total": 3895
+   },
+   {
+    "ward": "IJEBU-JESA",
+    "delim": "29-28-03",
+    "total": 15428
+   },
+   {
+    "ward": "IWOYE",
+    "delim": "29-28-04",
+    "total": 5862
+   },
+   {
+    "ward": "IKEJI-ILE",
+    "delim": "29-28-05",
+    "total": 3034
+   },
+   {
+    "ward": "IRA",
+    "delim": "29-28-06",
+    "total": 2045
+   },
+   {
+    "ward": "IKEJI ARAKEJI/OWENA",
+    "delim": "29-28-07",
+    "total": 12632
+   },
+   {
+    "ward": "APOTI /DAGBAJA",
+    "delim": "29-28-08",
+    "total": 9160
+   },
+   {
+    "ward": "IPETU IJESA  I",
+    "delim": "29-28-09",
+    "total": 7789
+   },
+   {
+    "ward": "IPETU-IJESA  II",
+    "delim": "29-28-10",
+    "total": 7916
+   },
+   {
+    "ward": "IJEDA/ ILOKO",
+    "delim": "29-28-11",
+    "total": 5563
+   },
+   {
+    "ward": "ERINMO/IWARAJA",
+    "delim": "29-28-12",
+    "total": 6328
+   }
+  ],
+  "OROLU": [
+   {
+    "ward": "OLUFON OROLU  'A'",
+    "delim": "29-29-01",
+    "total": 3662
+   },
+   {
+    "ward": "OLUFON OROLU  'B'",
+    "delim": "29-29-02",
+    "total": 5918
+   },
+   {
+    "ward": "OLUFON OROLU 'C'",
+    "delim": "29-29-03",
+    "total": 6640
+   },
+   {
+    "ward": "OLUFON OROLU 'D'",
+    "delim": "29-29-04",
+    "total": 6664
+   },
+   {
+    "ward": "OLUFON OROLU 'E'",
+    "delim": "29-29-05",
+    "total": 5030
+   },
+   {
+    "ward": "OLUFON OROLU 'F'",
+    "delim": "29-29-06",
+    "total": 4786
+   },
+   {
+    "ward": "OLUFON OROLU 'G'",
+    "delim": "29-29-07",
+    "total": 5018
+   },
+   {
+    "ward": "OLUFON OROLU 'H'",
+    "delim": "29-29-08",
+    "total": 3704
+   },
+   {
+    "ward": "OLUFON OROLU  'I'",
+    "delim": "29-29-09",
+    "total": 4045
+   },
+   {
+    "ward": "OLUFON OROLU   'J'",
+    "delim": "29-29-10",
+    "total": 5554
+   }
+  ],
+  "OSOGBO": [
+   {
+    "ward": "ATAOJA  'A'",
+    "delim": "29-30-01",
+    "total": 8721
+   },
+   {
+    "ward": "ATAOJA  'B'",
+    "delim": "29-30-02",
+    "total": 5935
+   },
+   {
+    "ward": "ATAOJA  'C'",
+    "delim": "29-30-03",
+    "total": 10894
+   },
+   {
+    "ward": "ATAOJA  'D'",
+    "delim": "29-30-04",
+    "total": 26674
+   },
+   {
+    "ward": "ATAOJA  'E'",
+    "delim": "29-30-05",
+    "total": 26430
+   },
+   {
+    "ward": "OTUN JAGUN 'B'",
+    "delim": "29-30-06",
+    "total": 8084
+   },
+   {
+    "ward": "ALAGBA",
+    "delim": "29-30-07",
+    "total": 10722
+   },
+   {
+    "ward": "ARE-AGO",
+    "delim": "29-30-08",
+    "total": 14999
+   },
+   {
+    "ward": "JAGUN 'A'",
+    "delim": "29-30-09",
+    "total": 5293
+   },
+   {
+    "ward": "JAGUN B'",
+    "delim": "29-30-10",
+    "total": 6016
+   },
+   {
+    "ward": "BABA KEKERE",
+    "delim": "29-30-11",
+    "total": 14528
+   },
+   {
+    "ward": "OTUN JAGUN 'A'",
+    "delim": "29-30-12",
+    "total": 7062
+   },
+   {
+    "ward": "EKETA",
+    "delim": "29-30-13",
+    "total": 6161
+   },
+   {
+    "ward": "OTUN BALOGUN 'A'",
+    "delim": "29-30-14",
+    "total": 12103
+   },
+   {
+    "ward": "EKERIN",
+    "delim": "29-30-15",
+    "total": 4082
+   }
+  ]
+ },
+ "puCount": {
+  "ATAKUMOSA EAST": 77,
+  "ATAKUMOSA WEST": 76,
+  "AYEDAADE": 150,
+  "AYEDIRE": 67,
+  "BOLUWADURO": 74,
+  "BORIPE": 112,
+  "EDE NORTH": 139,
+  "EDE SOUTH": 101,
+  "EGBEDORE": 90,
+  "EJIGBO": 133,
+  "IFE CENTRAL": 215,
+  "IFEDAYO": 63,
+  "IFE EAST": 200,
+  "IFELODUN": 145,
+  "IFE NORTH": 111,
+  "IFE SOUTH": 131,
+  "ILA": 124,
+  "ILESA EAST": 132,
+  "ILESA WEST": 121,
+  "IREPODUN": 133,
+  "IREWOLE": 138,
+  "ISOKAN": 95,
+  "IWO": 170,
+  "OBOKUN": 100,
+  "ODO-OTIN": 121,
+  "OLA-OLUWA": 62,
+  "OLORUNDA": 193,
+  "ORIADE": 123,
+  "OROLU": 85,
+  "OSOGBO": 282
+ },
+ "pwdByLga": {
+  "ATAKUMOSA EAST": 49,
+  "ATAKUMOSA WEST": 85,
+  "AYEDAADE": 255,
+  "AYEDIRE": 459,
+  "BOLUWADURO": 86,
+  "BORIPE": 154,
+  "EDE NORTH": 342,
+  "EDE SOUTH": 205,
+  "EGBEDORE": 142,
+  "EJIGBO": 403,
+  "IFE CENTRAL": 260,
+  "IFEDAYO": 107,
+  "IFE EAST": 246,
+  "IFELODUN": 389,
+  "IFE NORTH": 161,
+  "IFE SOUTH": 175,
+  "ILA": 650,
+  "ILESA EAST": 234,
+  "ILESA WEST": 307,
+  "IREPODUN": 167,
+  "IREWOLE": 359,
+  "ISOKAN": 297,
+  "IWO": 372,
+  "OBOKUN": 249,
+  "ODO-OTIN": 190,
+  "OLA-OLUWA": 189,
+  "OLORUNDA": 445,
+  "ORIADE": 309,
+  "OROLU": 123,
+  "OSOGBO": 612
+ },
+ "pwdByType": {
+  "albinism": 1022,
+  "autism": 349,
+  "blindness": 542,
+  "cognitive": 290,
+  "deafness": 606,
+  "physical": 1240,
+  "downs": 101,
+  "stature": 706,
+  "spinal": 43,
+  "others": 3122
+ },
+ "occupations": [
+  {
+   "name": "CIVIL SERVANT",
+   "total": 115158
+  },
+  {
+   "name": "PUBLIC SERVANT",
+   "total": 48920
+  },
+  {
+   "name": "BUSINESS",
+   "total": 265370
+  },
+  {
+   "name": "STUDENT",
+   "total": 752800
+  },
+  {
+   "name": "TRADING",
+   "total": 483970
+  },
+  {
+   "name": "ARTISAN",
+   "total": 320416
+  },
+  {
+   "name": "OTHER",
+   "total": 152224
+  },
+  {
+   "name": "FARMING/FISHING",
+   "total": 187312
+  },
+  {
+   "name": "HOUSE WIFE",
+   "total": 13063
+  }
+ ]
+}

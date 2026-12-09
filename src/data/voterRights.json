@@ -1,0 +1,173 @@
+{
+  "eyebrow": "Election-day field guide",
+  "title": "Know your rights at the polling unit.",
+  "intro": "A calm, practical guide for Nigerian voters when something does not go as expected. Save it before you leave home, and use it to find the safest next step.",
+  "notice": {
+    "title": "Important: read before acting",
+    "body": "This page provides general civic information, not legal advice. Official election instructions may change. Confirm current instructions with INEC, and prioritise your safety at all times."
+  },
+  "quickChecks": {
+    "title": "Before you leave home",
+    "intro": "A few checks can prevent a long, stressful trip.",
+    "items": [
+      "Confirm the polling unit where you are registered.",
+      "Confirm that you have your PVC.",
+      "Confirm that your name is in that polling unit's Register of Voters.",
+      "Keep your phone charged so you can make a calm record and reach an official channel if needed."
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "turned-away",
+      "number": "01",
+      "eyebrow": "Access",
+      "title": "I am being turned away.",
+      "summary": "Stay calm. Clarify what is happening, ask for the stated reason, and do not argue or put yourself at risk.",
+      "steps": [
+        "Move to a safe position and avoid confrontation. If the situation feels threatening, prioritise leaving safely.",
+        "Ask the presiding official for the specific reason you are being turned away.",
+        "Quietly note the polling unit, time, what was said, and the names or roles of officials if you can do so safely. Do not interfere with voting or record people without considering your safety.",
+        "Confirm that you are at the polling unit where you are registered, have your PVC, and are in that unit's Register of Voters.",
+        "Report the incident to INEC through its Citizens Contact Centre. Share only clear, factual details and do not promise yourself a particular outcome."
+      ],
+      "sourceIds": ["inec-election-day", "inec-contact"]
+    },
+    {
+      "id": "intimidation-danger",
+      "number": "02",
+      "eyebrow": "Safety first",
+      "title": "There is intimidation or immediate danger.",
+      "summary": "Your safety comes first. Do not confront officials, party agents, groups, or anyone making threats.",
+      "steps": [
+        "Move away from the danger and seek a safer place. Do not try to document the situation if doing so could expose you.",
+        "If there is immediate danger or someone needs urgent help, call Nigeria's national emergency number: 112.",
+        "When safe, make a brief factual note of the location, time, what happened, and any visible identifying details you can remember.",
+        "Report the election-related incident to INEC's Citizens Contact Centre. If you need legal assistance, contact the Legal Aid Council of Nigeria call-in centre.",
+        "Do not return to a dangerous situation to collect evidence, and do not confront the people involved."
+      ],
+      "sourceIds": ["govserv-112", "inec-contact", "legal-aid"]
+    },
+    {
+      "id": "pvc-rejection",
+      "number": "03",
+      "eyebrow": "Accreditation",
+      "title": "My PVC or accreditation is rejected.",
+      "summary": "Ask what requirement is said to be missing, then verify your assigned unit and register details before escalating.",
+      "steps": [
+        "Ask the presiding official for the stated reason your PVC or accreditation is being rejected. Keep the exchange calm and do not confront them.",
+        "Confirm that you are at the polling unit where you are registered, possess your PVC, and are in that unit's Register of Voters.",
+        "Note the time, polling unit, the stated reason, and the official's role if it is safe to do so. Keep your note factual.",
+        "Ask the official or INEC channel what current instruction applies. Official election instructions may change, so do not rely on an old post or second-hand claim.",
+        "Escalate the incident to INEC's Citizens Contact Centre. You may also contact the Legal Aid Council for legal assistance; this guide cannot predict a legal outcome."
+      ],
+      "sourceIds": ["inec-election-day", "inec-contact", "legal-aid"]
+    },
+    {
+      "id": "queue-at-close",
+      "number": "04",
+      "eyebrow": "Closing time",
+      "title": "I was already in the queue when polls closed.",
+      "summary": "If you were on the queue before the published close of poll, INEC says you will be accredited and allowed to vote.",
+      "steps": [
+        "Remain calm and stay in the queue if it is safe. Do not push, block access, or confront officials or other voters.",
+        "Ask the presiding official to confirm the published close time and that you were on the queue before that time.",
+        "Make a quiet note of the polling unit, time, and what the official says. Document only if it is safe and does not disrupt the process.",
+        "Confirm that you are at the polling unit where you are registered, possess your PVC, and are in that unit's Register of Voters.",
+        "If you are not accredited or allowed to vote, report the facts to INEC's Citizens Contact Centre and follow the current official instruction."
+      ],
+      "sourceIds": ["inec-election-day", "inec-contact"]
+    }
+  ],
+  "contacts": {
+    "title": "Keep these contacts close",
+    "intro": "Use the channel that matches the situation. NGelectionpolls support is separate from emergency services and official election authorities.",
+    "groups": [
+      {
+        "id": "official-election",
+        "label": "Official election authority",
+        "contacts": [
+          {
+            "name": "INEC Citizens Contact Centre",
+            "detail": "Election enquiries, incident reports and complaints",
+            "value": "INEC contact page",
+            "href": "https://www.inecnigeria.org/contact-us/",
+            "external": true
+          },
+          {
+            "name": "INEC published vanity contact",
+            "detail": "Published election hotline",
+            "value": "0700-CALL-INEC",
+            "href": "https://wp1.inecnigeria.org/news-all/inec-hotlines-and-vanity-number/",
+            "external": true
+          }
+        ]
+      },
+      {
+        "id": "safety-legal",
+        "label": "Safety and legal assistance",
+        "contacts": [
+          {
+            "name": "National emergency number",
+            "detail": "For immediate danger or urgent help",
+            "value": "112",
+            "href": "https://govserv.ng/faq/",
+            "external": true
+          },
+          {
+            "name": "Legal Aid Council of Nigeria",
+            "detail": "Call-in centre",
+            "value": "+234 703 191 5990",
+            "href": "https://legalaidcouncil.gov.ng/contact-us/",
+            "external": true
+          }
+        ]
+      },
+      {
+        "id": "ngelectionpolls",
+        "label": "NGelectionpolls support",
+        "contacts": [
+          {
+            "name": "NGelectionpolls support",
+            "detail": "Platform support and questions about this guide; not an emergency service or election authority",
+            "value": "Contact support",
+            "href": "/contact",
+            "external": false
+          }
+        ]
+      }
+    ]
+  },
+  "sourcesTitle": "Verify before you rely on it",
+  "sources": [
+    {
+      "id": "inec-election-day",
+      "label": "INEC: What happens on election day",
+      "detail": "INEC says voters must attend the polling unit where registered, possess a PVC, and be in that unit's Register of Voters. Voters on the queue before the published close of poll will be accredited and allowed to vote.",
+      "href": "https://www.inecnigeria.org/what-happens-on-election-day/"
+    },
+    {
+      "id": "inec-contact",
+      "label": "INEC: Citizens Contact Centre",
+      "detail": "Election enquiries, incident reports and complaints.",
+      "href": "https://www.inecnigeria.org/contact-us/"
+    },
+    {
+      "id": "legal-aid",
+      "label": "Legal Aid Council of Nigeria",
+      "detail": "Published contact details for its call-in centre.",
+      "href": "https://legalaidcouncil.gov.ng/contact-us/"
+    },
+    {
+      "id": "govserv-112",
+      "label": "Nigeria government services portal",
+      "detail": "Lists 112 as the national toll-free emergency number.",
+      "href": "https://govserv.ng/faq/"
+    },
+    {
+      "id": "inec-hotline",
+      "label": "INEC published hotlines and vanity number",
+      "detail": "INEC's published page for 0700-CALL-INEC.",
+      "href": "https://wp1.inecnigeria.org/news-all/inec-hotlines-and-vanity-number/"
+    }
+  ]
+}

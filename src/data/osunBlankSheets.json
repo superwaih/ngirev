@@ -1,0 +1,149 @@
+{
+  "note": "Osun 2026 governorship — the 18 polling units with NO election result: an INEC incident report form (over-voting / violence / snatching of election material) was filled instead of a completed EC8A; one sheet was fully blank with no reason attached. Sheet URLs fetched from the live IReV API document records so each affected PU can display its sheet for verification. remark = reason from the analysis document's Remark column; updatedAt = IReV upload timestamp (UTC).",
+  "sheets": {
+    "29-01-04-005": {
+      "name": "COMM. PRY. SCHOOL, OKE EGUN",
+      "ward": "IPERINDO",
+      "lga": "ATAKUMOSA EAST",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/600/6867/95955/f995796e-c00a-4586-a87b-e9a93784dbe1.jpg",
+      "updatedAt": "2026-08-16T17:37:23.222Z",
+      "remark": "Snatching of Election Material"
+    },
+    "29-01-05-002": {
+      "name": "L.A. PRY. SCHOOL, ALADODO",
+      "ward": "ETI-ONI",
+      "lga": "ATAKUMOSA EAST",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/600/6868/95960/44ec3818-38e8-4ba3-9d57-011681141f32.jpg",
+      "updatedAt": "2026-08-16T18:14:28.999Z",
+      "remark": "Violence"
+    },
+    "29-02-07-001": {
+      "name": "OJU OJA OKEBODE",
+      "ward": "OKE BODE",
+      "lga": "ATAKUMOSA WEST",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/601/6880/96038/a6e2c0fa-dffc-4027-96bb-a950aeef3ce0.jpg",
+      "updatedAt": "2026-08-16T18:14:46.696Z",
+      "remark": "Violence"
+    },
+    "29-03-02-006": {
+      "name": "ILE MOYEGUN, OBADA AREA, GBONGAN",
+      "ward": "OTUN BALOGUN",
+      "lga": "AYEDAADE",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/602/6886/96078/b45ac606-2103-4062-8b58-728e86855ac1.jpg",
+      "updatedAt": "2026-08-16T18:12:47.686Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-03-09-004": {
+      "name": "GBEKE HALL, GBEKE AREA, ORILE OWU",
+      "ward": "OBALUFON",
+      "lga": "AYEDAADE",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/602/6893/96164/5195bdaf-350d-4660-bc99-d8e2d3ea5a92.jpg",
+      "updatedAt": "2026-08-16T18:13:01.085Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-03-10-003": {
+      "name": "FARM SETTLEMENT, FARM SETTLEMENT, ORILEOWU",
+      "ward": "ANLUGBUA",
+      "lga": "AYEDAADE",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/602/6894/96173/c022ae2e-4460-4612-8e56-7eb4c7bc789e.jpg",
+      "updatedAt": "2026-08-16T17:37:03.541Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-10-02-012": {
+      "name": "OBELAWO QUARTERS",
+      "ward": "ELEJIGBO 'B'/OSOLO",
+      "lga": "EJIGBO",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/609/6959/96672/d73364ca-4016-4db0-b087-1f231a2ba27d.jpg",
+      "updatedAt": "2026-08-16T18:12:32.134Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-10-04-013": {
+      "name": "IROYIN AYO OPEN SPACE, OKE IBUKUN AREA",
+      "ward": "ELEJIGBO 'D'/EJEMU",
+      "lga": "EJIGBO",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/609/6961/662969/b067cc69-1fd5-4d04-bbb1-993a57d7094e.jpg",
+      "updatedAt": "2026-08-16T18:11:19.138Z",
+      "remark": "Violence"
+    },
+    "29-10-05-002": {
+      "name": "C.A.C.PRY. SCHOOL, 1",
+      "ward": "ELEJIGBO/AYEGBOGBO",
+      "lga": "EJIGBO",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/609/6962/96692/97a41ddf-eb61-4e1e-8616-939ecc4772a1.jpg",
+      "updatedAt": "2026-08-16T18:13:17.921Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-15-08-007": {
+      "name": "ODU HALL, MORO",
+      "ward": "MORO",
+      "lga": "IFE NORTH",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/613/7019/97250/0e7b5ec6-537c-4b47-bd9a-5a4103cbce9d.jpg",
+      "updatedAt": "2026-08-16T18:13:32.798Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-23-14-007": {
+      "name": "ASHIPA-ONIYANGI VILLAGE",
+      "ward": "OKE-OBA  I",
+      "lga": "IWO",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/620/7111/98136/6482c9f3-62bf-45e7-84ee-ace752bf7df2.jpg",
+      "updatedAt": "2026-08-16T17:32:49.602Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-25-13-002": {
+      "name": "JALUGUN/AIBIO SQUARE, INISA",
+      "ward": "JAGUN OSI BALE ODE",
+      "lga": "ODO-OTIN",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/622/7135/98330/a2f5a378-c7cd-424a-a081-640d043e2ecb.jpg",
+      "updatedAt": "2026-08-16T18:14:07.804Z",
+      "remark": "Violence"
+    },
+    "29-27-03-006": {
+      "name": "ENIKANOYUN DISPENSARY",
+      "ward": "AKOGUN",
+      "lga": "OLORUNDA",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/624/7150/98434/83b9920d-ae4b-421c-adf7-e5ed19f5df71.jpg",
+      "updatedAt": "2026-08-16T18:11:15.723Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-29-03-006": {
+      "name": "MOSAFEJO AREA 1",
+      "ward": "OLUFON OROLU 'C'",
+      "lga": "OROLU",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/626/7173/98657/9da458de-7073-43f2-9517-55ed472408f6.jpg",
+      "updatedAt": "2026-08-16T18:13:49.104Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-29-04-004": {
+      "name": "AYETORO AREA",
+      "ward": "OLUFON OROLU 'D'",
+      "lga": "OROLU",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/626/7174/98664/bcc5030c-be1a-461d-a138-c7375feea987.jpg",
+      "updatedAt": "2026-08-16T18:12:03.764Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-29-04-008": {
+      "name": "IFON/ERIN GRAM. SCHOOL, ROAD",
+      "ward": "OLUFON OROLU 'D'",
+      "lga": "OROLU",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/626/7174/98668/ca6cb4bf-b9a3-48d8-bfdb-232321f6320f.jpg",
+      "updatedAt": "2026-08-16T18:11:33.283Z",
+      "remark": "Issue of Over-Voting"
+    },
+    "29-29-05-001": {
+      "name": "OOYE SQUARE",
+      "ward": "OLUFON OROLU 'E'",
+      "lga": "OROLU",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/626/7175/98669/02afea39-014e-4c24-b69c-2b4deeee946d.jpg",
+      "updatedAt": "2026-08-16T18:11:43.957Z",
+      "remark": "Violence"
+    },
+    "29-30-03-006": {
+      "name": "AKINLOYE MOSQUE AREA",
+      "ward": "ATAOJA  'C'",
+      "lga": "OSOGBO",
+      "url": "https://inc-s3-cache.incportals.com/cached/express/results/2998/30/627/7183/98749/c425aa97-b1f0-48b6-b9a1-c32c85185596.jpg",
+      "updatedAt": "2026-08-15T17:18:07.895Z",
+      "remark": "Fully Blank"
+    }
+  }
+}

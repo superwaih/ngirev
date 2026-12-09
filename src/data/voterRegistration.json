@@ -1,0 +1,68 @@
+{
+  "eyebrow": "INEC civic notice · 2025–2026",
+  "title": "Your vote starts with a registration appointment.",
+  "intro": "The current nationwide online pre-registration window is open through 30 August 2026. Start online, then attend an INEC appointment for biometric capture.",
+  "deadline": "2026-08-30T23:59:59+01:00",
+  "deadlineLabel": "Online pre-registration closes",
+  "deadlineDisplay": "30 August 2026 · 23:59 WAT",
+  "windowLabel": "18 August 2025 — 30 August 2026",
+  "countdownLoadingLabel": "Checking the live deadline",
+  "countdownActiveLabel": "Time remaining in the published window",
+  "countdownEndedTitle": "This published window has ended.",
+  "countdownEndedBody": "Check INEC directly for the next voter registration notice and any updated instructions.",
+  "eligibilityTitle": "Who can register?",
+  "eligibilityIntro": "INEC’s registration guidelines identify these eligibility checks:",
+  "eligibility": [
+    "You are a Nigerian citizen resident in Nigeria.",
+    "You are at least 18 years old by the day you register.",
+    "You can provide proof of identity, age and nationality if asked."
+  ],
+  "processTitle": "A clear path from online form to biometric capture",
+  "processIntro": "Online pre-registration is the first step. It does not replace the physical appointment.",
+  "steps": [
+    {
+      "number": "01",
+      "title": "Begin online",
+      "body": "Use INEC’s official Continuous Voter Registration portal to complete your pre-registration."
+    },
+    {
+      "number": "02",
+      "title": "Book the physical appointment",
+      "body": "Online pre-registration still requires you to attend a physical INEC appointment."
+    },
+    {
+      "number": "03",
+      "title": "Capture your biometrics",
+      "body": "Attend the appointment so INEC can complete the required biometric capture."
+    }
+  ],
+  "actionTitle": "Go to the official portals",
+  "actionIntro": "NGelectionpolls helps you find the signal. INEC handles registration.",
+  "actionLinks": [
+    {
+      "label": "Start online pre-registration",
+      "detail": "INEC Continuous Voter Registration portal",
+      "href": "https://cvr.inec.gov.ng/"
+    },
+    {
+      "label": "Find an INEC registration centre",
+      "detail": "INEC Election and Fingerprint Lookup portal",
+      "href": "https://efloc.inecnigeria.org/"
+    }
+  ],
+  "sourcesTitle": "Read the source notices",
+  "sourcesIntro": "Dates and requirements on this page are drawn from INEC’s published materials. Always confirm the latest notice before you travel.",
+  "sources": [
+    {
+      "label": "CVR 2025–2026 notice",
+      "detail": "Nationwide online pre-registration dates and new offices",
+      "href": "https://wp1.inecnigeria.org/wp-content/uploads/CONTINUOUS-VOTER-REGISTRATION-CVR-2025-2026_w-new-offices-4.pdf"
+    },
+    {
+      "label": "INEC registration guidelines",
+      "detail": "Eligibility and registration guidance",
+      "href": "https://www.inecnigeria.org/guidelines-for-registration/"
+    }
+  ],
+  "trustNote": "This is public information, not a registration service. INEC is the authority for appointments, documents and changes to the published window."
+}

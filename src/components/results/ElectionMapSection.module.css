@@ -1,0 +1,15 @@
+.topics { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; }
+.topic { border: 1px solid var(--border-dim); border-radius: 10px; padding: 13px; min-width: 0; background: var(--bg-card); }
+.topic h5 { font-size: 12px; font-weight: 750; margin-bottom: 8px; color: var(--text); }
+.topic p { font-size: 11px; line-height: 1.6; color: var(--text-2); overflow-wrap: anywhere; }
+.topic dl { grid-template-columns: minmax(0, 1fr) auto; font-size: 11px; margin: 8px 0; }
+.topic table { width: 100%; font-size: 11px; border-collapse: collapse; }
+.topic th { text-align: left; color: var(--text-3); font-weight: 500; }
+.topic td:last-child, .topic th:last-child { text-align: right; font-family: 'DM Mono', monospace; }
+.topic td, .topic th { padding: 5px 0; border-bottom: 1px solid var(--border-dim); }
+.topic a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.warning { border: 1px solid #aa7428; border-left: 4px solid #aa7428; background: color-mix(in srgb, #aa7428 10%, var(--bg-card)); padding: 12px 14px; border-radius: 8px; margin: 12px 0; font-size: 12px; line-height: 1.6; color: var(--text); }
+.sources { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); display: grid; gap: 6px; color: var(--text-3); font-size: 11px; line-height: 1.6; overflow-wrap: anywhere; }
+.details .topics { grid-template-columns: 1fr; gap: 10px; }
+.layerLabel { color: var(--accent); font-weight: 700; }
+@media (max-width: 767px) { .topics { grid-template-columns: 1fr; } }

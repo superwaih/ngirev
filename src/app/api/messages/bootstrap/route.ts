@@ -1,0 +1,18 @@
+import { NextRequest, NextResponse } from 'next/server';
+import { requireLiveMessagingSession } from '@/lib/messaging/auth';
+import { activeScope, pool, scopesOverlap, userScopes } from '@/lib/messaging/service';
+import { resolveMessagingRealtimeUrl } from '@/lib/messaging/realtime-url';
+export async function GET(req: NextRequest) {
+ const a=await requireLiveMessagingSession(req); if(!a.ok)return a.response;
+ try { const db=pool(),scope=await activeScope(db,a.session),myScopes=await userScopes(db,a.session.userId);
+ const r=await db.query(`SELECT c.id,c.type,c.title,c.description,c.status,c.state,c.lga,c.ward,c.election_id,c.updated_at,mine.member_role,
+ COALESCE((SELECT json_agg(json_build_object('id',u.id,'displayName',u.display_name,'role',u.role)) FROM tr_conversation_members m JOIN tr_users u ON u.id=m.user_id WHERE m.conversation_id=c.id AND m.left_at IS NULL),'[]') members,
+ (SELECT json_build_object('id',x.id,'body',x.body,'createdAt',x.created_at) FROM tr_messages x WHERE x.conversation_id=c.id AND x.removed_at IS NULL ORDER BY x.created_at DESC LIMIT 1) last_message,
+ (SELECT count(*)::int FROM tr_messages x LEFT JOIN tr_message_receipts z ON z.message_id=x.id AND z.user_id=$1 WHERE x.conversation_id=c.id AND x.sender_id<>$1 AND z.read_at IS NULL) unread_count
+ FROM tr_conversations c JOIN tr_conversation_members mine ON mine.conversation_id=c.id AND mine.user_id=$1 AND mine.left_at IS NULL WHERE c.status='open' ORDER BY c.updated_at DESC LIMIT 100`,[a.session.userId]);
+ const users=await db.query(`SELECT u.id,u.display_name,u.role,u.state,u.lga,u.ward FROM tr_users u WHERE u.status='approved' AND u.id<>$1 LIMIT 500`,[a.session.userId]);
+ const eligible=[] as Array<Record<string,unknown>>; for(const u of users.rows){const s=await userScopes(db,u.id);if(s.some(x=>myScopes.some(y=>scopesOverlap(x,y))))eligible.push({id:u.id,name:u.display_name,displayName:u.display_name,role:u.role,geography:[u.ward,u.lga,u.state].filter(Boolean).join(', ')||'National'});}
+ const broadcasts=await db.query(`UPDATE tr_broadcast_deliveries d SET delivered_at=COALESCE(d.delivered_at,now()) FROM tr_broadcasts b WHERE b.id=d.broadcast_id AND d.user_id=$1 AND d.read_at IS NULL AND (b.status='sent' OR (b.status='scheduled' AND b.scheduled_at<=now())) RETURNING b.id,b.title,b.body,b.created_at "createdAt",d.delivered_at "deliveredAt"`,[a.session.userId]);
+ return NextResponse.json({currentUser:{id:a.session.userId,name:a.session.displayName,displayName:a.session.displayName,role:a.session.role},conversations:r.rows.filter(c=>myScopes.some(x=>scopesOverlap(x,c))).map(x=>{const members=x.members as Array<Record<string,unknown>>;const other=members.find(m=>m.id!==a.session.userId);return{id:x.id,type:x.type,kind:x.type==='group'?'group':'direct',title:x.title||(x.type==='direct'?other?.displayName:'Conversation'),description:x.description,status:x.status,state:x.state,lga:x.lga,ward:x.ward,geography:[x.ward,x.lga,x.state].filter(Boolean).join(', '),electionId:x.election_id,members:members.map(m=>({...m,name:m.displayName})),lastMessage:x.last_message,unreadCount:x.unread_count,updatedAt:x.updated_at,canManage:a.session.role==='super-admin'||['owner','admin'].includes(x.member_role)}}),eligibleUsers:eligible,broadcasts:broadcasts.rows,realtimeUrl:resolveMessagingRealtimeUrl(),agoraEnabled:Boolean(process.env.AGORA_APP_ID&&process.env.AGORA_APP_CERTIFICATE)});
+ } catch(error){console.error('[messages/bootstrap]',error);return NextResponse.json({error:'Messaging is unavailable'},{status:503});}
+}

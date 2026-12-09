@@ -1,0 +1,905 @@
+{
+  "summary": {
+    "attempted": 55,
+    "numericCoordinates": 46,
+    "corrected": 10,
+    "date": "2026-09-28"
+  },
+  "corrections": [
+    {
+      "id": "36-01-01-003",
+      "name": "TUBUKI/GARKA",
+      "before": [
+        6.0001984,
+        11.866601
+      ],
+      "after": [
+        6.0262,
+        11.8552
+      ],
+      "distanceMetres": 3100.5,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-004",
+      "name": "MALLAMAWA/PRI. SCH.",
+      "before": [
+        6.006362,
+        11.865049
+      ],
+      "after": [
+        6.0294,
+        11.8693
+      ],
+      "distanceMetres": 2551.1,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-005",
+      "name": "KAWAYE I /MAKARANTA",
+      "before": [
+        5.999744,
+        11.868432
+      ],
+      "after": [
+        6.0336,
+        11.8231
+      ],
+      "distanceMetres": 6243.7,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-006",
+      "name": "KAWAYE  II/KANWURI",
+      "before": [
+        5.9997516,
+        11.867854
+      ],
+      "after": [
+        6.0316,
+        11.8199
+      ],
+      "distanceMetres": 6359.7,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-007",
+      "name": "DAWON -JIYA/KANWURI",
+      "before": [
+        5.999925,
+        11.866776
+      ],
+      "after": [
+        6.1122,
+        11.8194
+      ],
+      "distanceMetres": 13305.9,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-008",
+      "name": "DUZA/PRI. SCH",
+      "before": [
+        6.003558,
+        11.864307
+      ],
+      "after": [
+        6.0793,
+        11.8993
+      ],
+      "distanceMetres": 9114.0,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-009",
+      "name": "DANGAZAU/PRI. SCH",
+      "before": [
+        6.002613,
+        11.8693
+      ],
+      "after": [
+        6.0325,
+        11.9129
+      ],
+      "distanceMetres": 5837.8,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-011",
+      "name": "ZAMFARAWA/PRI. SCHOOL",
+      "before": [
+        6.0002418,
+        11.869013
+      ],
+      "after": [
+        5.93,
+        11.9553
+      ],
+      "distanceMetres": 12266.3,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-012",
+      "name": "KASUMKA/PRI. SCHOOL",
+      "before": [
+        6.0013094,
+        11.865248
+      ],
+      "after": [
+        5.9119,
+        11.8961
+      ],
+      "distanceMetres": 10316.0,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    },
+    {
+      "id": "36-01-01-013",
+      "name": "MAKAKARI/PRI. SCHOOL",
+      "before": [
+        6.0002723,
+        11.867154
+      ],
+      "after": [
+        5.8998,
+        11.9232
+      ],
+      "distanceMetres": 12583.7,
+      "sourceUrl": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28"
+    }
+  ],
+  "records": [
+    {
+      "id": "19-42-05-001",
+      "name": "GERA I",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64427",
+      "coordinates": [
+        8.5533,
+        12.0916
+      ],
+      "distanceFromCsvMetres": 1.8,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-002",
+      "name": "GERA II",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64428",
+      "coordinates": [
+        8.5635,
+        12.105
+      ],
+      "distanceFromCsvMetres": 5.1,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-003",
+      "name": "KERA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64429",
+      "coordinates": [
+        8.512,
+        12.0855
+      ],
+      "distanceFromCsvMetres": 3.8,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-004",
+      "name": "PANISAU I",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64430",
+      "coordinates": [
+        8.5445,
+        12.0793
+      ],
+      "distanceFromCsvMetres": 4.8,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-005",
+      "name": "PANISAU II",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64431",
+      "coordinates": [
+        8.5444,
+        12.0796
+      ],
+      "distanceFromCsvMetres": 4.9,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-006",
+      "name": "PANISAU III",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64432",
+      "coordinates": [
+        8.5443,
+        12.0794
+      ],
+      "distanceFromCsvMetres": 2.9,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-007",
+      "name": "PANISAU IV",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64433",
+      "coordinates": [
+        8.5406,
+        12.0809
+      ],
+      "distanceFromCsvMetres": 1.7,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-008",
+      "name": "PANISAU V",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64434",
+      "coordinates": [
+        8.5353,
+        12.0786
+      ],
+      "distanceFromCsvMetres": 5.3,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-009",
+      "name": "SABON GARI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64435",
+      "coordinates": [
+        8.5141,
+        12.0811
+      ],
+      "distanceFromCsvMetres": 6.9,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-010",
+      "name": "WALAWA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64436",
+      "coordinates": [
+        8.534,
+        12.0646
+      ],
+      "distanceFromCsvMetres": 6.9,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-011",
+      "name": "YOLA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "64437",
+      "coordinates": [
+        8.5341,
+        12.0643
+      ],
+      "distanceFromCsvMetres": 3.9,
+      "status": "consistent"
+    },
+    {
+      "id": "19-42-05-012",
+      "name": "KERA AREWA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646372",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-013",
+      "name": "UNGUWAR  TUDU",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646373",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-014",
+      "name": "TUDUN BARIKI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646374",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-015",
+      "name": "BANKAURA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646375",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-016",
+      "name": "KANYAR AMANA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646376",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-017",
+      "name": "GALADIMAWA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646377",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-018",
+      "name": "GANDUN SARKI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646378",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-019",
+      "name": "KERA CIKINGARI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646379",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "19-42-05-020",
+      "name": "KYANKYARAN",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "646380",
+      "coordinates": null,
+      "distanceFromCsvMetres": null,
+      "status": "no_coordinate"
+    },
+    {
+      "id": "29-13-03-001",
+      "name": "CATHOLIC TECHNICAL COLLEGE, ILODE",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "96998",
+      "coordinates": [
+        4.5749,
+        7.4824
+      ],
+      "distanceFromCsvMetres": 1.7,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-002",
+      "name": "LOCAL AUTHORIY PRY. SCHOOL, MOSARAJO VILLAGE",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "96999",
+      "coordinates": [
+        4.6288,
+        7.4852
+      ],
+      "distanceFromCsvMetres": 5.0,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-003",
+      "name": "ILALA OBALAYAN ILALA OBALAYAN VILLAGE",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "97000",
+      "coordinates": [
+        4.613,
+        7.4699
+      ],
+      "distanceFromCsvMetres": 6.6,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-004",
+      "name": "SAGA/ELEKIRI/OBALAYAN, ELEKIRI VILLAGE",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "97001",
+      "coordinates": [
+        4.6179,
+        7.4828
+      ],
+      "distanceFromCsvMetres": 4.2,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-005",
+      "name": "LOCAL AUTHORITY PRY. SCHOOL, ILALA OWENA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "97002",
+      "coordinates": [
+        4.6337,
+        7.4558
+      ],
+      "distanceFromCsvMetres": 3.9,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-006",
+      "name": "OONI GIRLS' HIGH SCHOOL, OKE-OGBO",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "97003",
+      "coordinates": [
+        4.5757,
+        7.4704
+      ],
+      "distanceFromCsvMetres": 3.1,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-007",
+      "name": "LOCAL AUTHORITY PRY. SCHOOL ILODE, IFEWARA ROAD",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "97004",
+      "coordinates": [
+        4.5719,
+        7.483
+      ],
+      "distanceFromCsvMetres": 5.7,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-008",
+      "name": "IRE-AKARI COMM. PRY SCHOOL, KOSERE IFEWARA RD, ILE IFE",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "663041",
+      "coordinates": [
+        4.587176554,
+        7.478254915
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-009",
+      "name": "O/S IN FRONT OF KANMI ADEFIOYE BUS STOP IFEWARA RD",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "663042",
+      "coordinates": [
+        4.591595158,
+        7.477254981
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-010",
+      "name": "O/S PLAYING FIELD ON OLORUNSOGO LINE 2 BESIDE STATE HOSPITAL OKE OGBO AREA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "663043",
+      "coordinates": [
+        4.57951013,
+        7.463968411
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-011",
+      "name": "O/S IGBEYINADUN OLUWA LINE 6 JUNCTION OKE OGBO",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "663044",
+      "coordinates": [
+        4.585886747,
+        7.464658214
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-012",
+      "name": "O/S OPP CHIEF IYALAJE HOUSE, OMITOTO LINE 1 BY AWOMINURE JUNCTION",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "663045",
+      "coordinates": [
+        4.573039971,
+        7.486836698
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "29-13-03-013",
+      "name": "O/S IN FRONT OF PRY HEALTH CENTRE OMITOTO, LINE 3, ILODE",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "663046",
+      "coordinates": [
+        4.574748203,
+        7.486289871
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-001",
+      "name": "BAGEGA I/KANWURI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117460",
+      "coordinates": [
+        6.0032,
+        11.8642
+      ],
+      "distanceFromCsvMetres": 17.2,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-002",
+      "name": "BAGEGA II/MAKARANTA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117461",
+      "coordinates": [
+        6.0005,
+        11.8669
+      ],
+      "distanceFromCsvMetres": 27.6,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-003",
+      "name": "TUBUKI/GARKA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117462",
+      "coordinates": [
+        6.0262,
+        11.8552
+      ],
+      "distanceFromCsvMetres": 3100.5,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-004",
+      "name": "MALLAMAWA/PRI. SCH.",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117463",
+      "coordinates": [
+        6.0294,
+        11.8693
+      ],
+      "distanceFromCsvMetres": 2551.1,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-005",
+      "name": "KAWAYE I /MAKARANTA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117464",
+      "coordinates": [
+        6.0336,
+        11.8231
+      ],
+      "distanceFromCsvMetres": 6243.7,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-006",
+      "name": "KAWAYE  II/KANWURI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117465",
+      "coordinates": [
+        6.0316,
+        11.8199
+      ],
+      "distanceFromCsvMetres": 6359.7,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-007",
+      "name": "DAWON -JIYA/KANWURI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117466",
+      "coordinates": [
+        6.1122,
+        11.8194
+      ],
+      "distanceFromCsvMetres": 13305.9,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-008",
+      "name": "DUZA/PRI. SCH",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117467",
+      "coordinates": [
+        6.0793,
+        11.8993
+      ],
+      "distanceFromCsvMetres": 9114.0,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-009",
+      "name": "DANGAZAU/PRI. SCH",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117468",
+      "coordinates": [
+        6.0325,
+        11.9129
+      ],
+      "distanceFromCsvMetres": 5837.8,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-010",
+      "name": "DUTSI/GARKA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117469",
+      "coordinates": [
+        5.9675,
+        11.9455
+      ],
+      "distanceFromCsvMetres": 3.2,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-011",
+      "name": "ZAMFARAWA/PRI. SCHOOL",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117470",
+      "coordinates": [
+        5.93,
+        11.9553
+      ],
+      "distanceFromCsvMetres": 12266.3,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-012",
+      "name": "KASUMKA/PRI. SCHOOL",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117471",
+      "coordinates": [
+        5.9119,
+        11.8961
+      ],
+      "distanceFromCsvMetres": 10316.0,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-013",
+      "name": "MAKAKARI/PRI. SCHOOL",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "117472",
+      "coordinates": [
+        5.8998,
+        11.9232
+      ],
+      "distanceFromCsvMetres": 12583.7,
+      "status": "updated_from_inec"
+    },
+    {
+      "id": "36-01-01-014",
+      "name": "GARKAR AJIYA BAKIN KASUWA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673673",
+      "coordinates": [
+        6.004337722,
+        11.86614478
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-015",
+      "name": "BAGEGA ASIBITI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673674",
+      "coordinates": [
+        6.000127718,
+        11.86795562
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-016",
+      "name": "TUBUKI MAKARANTA",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673675",
+      "coordinates": [
+        6.028704979,
+        11.85515118
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-017",
+      "name": "KAWAYE ASIBITI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673676",
+      "coordinates": [
+        6.034093201,
+        11.8239152
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-018",
+      "name": "SHIYAR LIMAN",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673677",
+      "coordinates": [
+        6.03153538,
+        11.82185663
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-019",
+      "name": "TUNGAR DAJI P S",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673678",
+      "coordinates": [
+        6.044396237,
+        11.53579365
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-020",
+      "name": "TUNTAJIYA PRI SCH",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673679",
+      "coordinates": [
+        6.024429202,
+        11.90138495
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-021",
+      "name": "SUMKE G/HAKIMI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673680",
+      "coordinates": [
+        5.856748223,
+        12.04455218
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    },
+    {
+      "id": "36-01-01-022",
+      "name": "MAKAKARI G/HAKIMI",
+      "source": "INEC live polling-unit locator",
+      "url": "https://cvr.inecnigeria.org/pu",
+      "checked": "2026-09-28",
+      "portalId": "673681",
+      "coordinates": [
+        5.856748223,
+        11.81319656
+      ],
+      "distanceFromCsvMetres": 0.0,
+      "status": "consistent"
+    }
+  ]
+}
